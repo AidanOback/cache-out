@@ -2,6 +2,31 @@
 *.rbxlx
 *.rbxm
 *.rbxmx
+!assets/CacheOut_Lobby2.rbxmx
 
 .DS_Store
 Thumbs.db
+
+# Local validation tools and generated artifacts
+tools/luau/
+tools/geometry_lib/
+tools/__pycache__/
+tools/luau-windows.zip
+tools/*.generated.luau
+tools/arena-inspection.json
+tools/castle-inspection.json
+tools/lobby-inspection.json
+
+tools/shooting-range-inspection.json
+tools/shooting-range-collision-inspection.json
+tools/gameplay-validation.log
+tools/rojo-serve*.log
+
+# Blender autosave copies and Python caches
+*.blend1
+__pycache__/
+
+# Logs and reports written by the tools
+tools/*.log
+tools/*-inspection.json
+tools/*-validation.json

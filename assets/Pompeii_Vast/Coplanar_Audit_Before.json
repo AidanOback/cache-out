@@ -1,0 +1,1046 @@
+[
+  {
+    "objects": [
+      "SPAWN_E_RedWall",
+      "SPAWN_E_RedWall.001"
+    ],
+    "samples": 24,
+    "position": [
+      239.19998168945312,
+      0.0,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_N_RedWall",
+      "SPAWN_N_RedWall.001"
+    ],
+    "samples": 24,
+    "position": [
+      1.464677683337464e-14,
+      239.19998168945312,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_W_RedWall",
+      "SPAWN_W_RedWall.001"
+    ],
+    "samples": 24,
+    "position": [
+      -239.19998168945312,
+      2.929355366674928e-14,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_S_RedWall",
+      "SPAWN_S_RedWall.001"
+    ],
+    "samples": 24,
+    "position": [
+      -4.394032541792624e-14,
+      -239.19998168945312,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.056",
+      "VAST_AshDrift.077"
+    ],
+    "samples": 16,
+    "position": [
+      -330.7791748046875,
+      -311.4587097167969,
+      8.000542640686035
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.139",
+      "VAST_AshDrift.150"
+    ],
+    "samples": 14,
+    "position": [
+      418.8302001953125,
+      128.4560546875,
+      7.989614486694336
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.121",
+      "VAST_AshDrift.140"
+    ],
+    "samples": 12,
+    "position": [
+      -223.3000030517578,
+      -257.0003967285156,
+      7.984212398529053
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.088",
+      "VAST_AshDrift.143"
+    ],
+    "samples": 10,
+    "position": [
+      318.947509765625,
+      344.9039306640625,
+      7.979867458343506
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.016",
+      "VAST_AshDrift.047"
+    ],
+    "samples": 8,
+    "position": [
+      44.30412673950195,
+      -394.6875,
+      7.996438503265381
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.037",
+      "VAST_AshDrift.136"
+    ],
+    "samples": 8,
+    "position": [
+      269.8569030761719,
+      -443.7511291503906,
+      7.9886860847473145
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_E_RedWall",
+      "SPAWN_E_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      239.19998168945312,
+      0.0,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_E_RedWall.001",
+      "SPAWN_E_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      239.19998168945312,
+      0.0,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_N_RedWall",
+      "SPAWN_N_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      1.464677683337464e-14,
+      239.19998168945312,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_N_RedWall.001",
+      "SPAWN_N_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      1.464677683337464e-14,
+      239.19998168945312,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_W_RedWall",
+      "SPAWN_W_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      -239.19998168945312,
+      2.929355366674928e-14,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_W_RedWall.001",
+      "SPAWN_W_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      -239.19998168945312,
+      2.929355366674928e-14,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_S_RedWall",
+      "SPAWN_S_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      -4.394032541792624e-14,
+      -239.19998168945312,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "SPAWN_S_RedWall.001",
+      "SPAWN_S_RuinBack"
+    ],
+    "samples": 8,
+    "position": [
+      -4.394032541792624e-14,
+      -239.19998168945312,
+      1.9081249237060547
+    ]
+  },
+  {
+    "objects": [
+      "CAVE_N_NaturalDescent",
+      "UPPER_Landing"
+    ],
+    "samples": 7,
+    "position": [
+      2.384185791015625e-07,
+      56.625,
+      87.19999694824219
+    ]
+  },
+  {
+    "objects": [
+      "CAVE_W_NaturalDescent",
+      "UPPER_Landing.001"
+    ],
+    "samples": 7,
+    "position": [
+      -56.625,
+      2.384185791015625e-07,
+      87.19999694824219
+    ]
+  },
+  {
+    "objects": [
+      "CAVE_S_NaturalDescent",
+      "UPPER_Landing.002"
+    ],
+    "samples": 7,
+    "position": [
+      -2.384185791015625e-07,
+      -56.625,
+      87.19999694824219
+    ]
+  },
+  {
+    "objects": [
+      "CAVE_E_NaturalDescent",
+      "UPPER_Landing.003"
+    ],
+    "samples": 7,
+    "position": [
+      56.625,
+      -2.384185791015625e-07,
+      87.19999694824219
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.012",
+      "VAST_AshDrift.097"
+    ],
+    "samples": 6,
+    "position": [
+      -486.906982421875,
+      -37.6807861328125,
+      8.01060962677002
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.048",
+      "VAST_AshDrift.132"
+    ],
+    "samples": 6,
+    "position": [
+      -125.7508316040039,
+      396.4226989746094,
+      7.994594097137451
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.051",
+      "VAST_AshDrift.145"
+    ],
+    "samples": 4,
+    "position": [
+      -186.2135467529297,
+      -480.7540283203125,
+      7.9906439781188965
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.010",
+      "VAST_AshDrift.067"
+    ],
+    "samples": 4,
+    "position": [
+      -122.28345489501953,
+      476.662353515625,
+      7.992149353027344
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.081",
+      "VAST_AshDrift.106"
+    ],
+    "samples": 4,
+    "position": [
+      234.3123321533203,
+      437.6690979003906,
+      7.992218017578125
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_E_Parapet_75_1",
+      "ASCENT_E_Parapet_76_1"
+    ],
+    "samples": 4,
+    "position": [
+      48.60788345336914,
+      110.02645874023438,
+      135.01535034179688
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_E_Parapet_76_1",
+      "ASCENT_E_Parapet_77_1"
+    ],
+    "samples": 4,
+    "position": [
+      46.313682556152344,
+      108.92597198486328,
+      135.01040649414062
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_N_Parapet_75_1",
+      "ASCENT_N_Parapet_76_1"
+    ],
+    "samples": 4,
+    "position": [
+      -110.02645874023438,
+      48.60788345336914,
+      135.0227813720703
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_N_Parapet_76_1",
+      "ASCENT_N_Parapet_77_1"
+    ],
+    "samples": 4,
+    "position": [
+      -108.92597198486328,
+      46.313682556152344,
+      135.017822265625
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_W_Parapet_75_1",
+      "ASCENT_W_Parapet_76_1"
+    ],
+    "samples": 4,
+    "position": [
+      -48.60788345336914,
+      -110.02645874023438,
+      135.0301971435547
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_W_Parapet_76_1",
+      "ASCENT_W_Parapet_77_1"
+    ],
+    "samples": 4,
+    "position": [
+      -46.313682556152344,
+      -108.92597198486328,
+      135.02525329589844
+    ]
+  },
+  {
+    "objects": [
+      "ASCENT_S_Parapet_75_1",
+      "ASCENT_S_Parapet_76_1"
+    ],
+    "samples": 4,
+    "position": [
+      110.02645874023438,
+      -48.60788345336914,
+      135.01040649414062
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.005",
+      "VAST_AshDrift.096"
+    ],
+    "samples": 2,
+    "position": [
+      102.28512573242188,
+      428.7388610839844,
+      7.996302127838135
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.069",
+      "VAST_ExcavatedWall.014"
+    ],
+    "samples": 2,
+    "position": [
+      -174.9412841796875,
+      432.994873046875,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.070",
+      "VAST_ExcavatedWall.008"
+    ],
+    "samples": 2,
+    "position": [
+      160.956787109375,
+      290.3737487792969,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.078",
+      "VAST_ExcavatedWall.002"
+    ],
+    "samples": 2,
+    "position": [
+      432.994873046875,
+      174.9412841796875,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.087",
+      "VAST_ExcavatedWall.044"
+    ],
+    "samples": 2,
+    "position": [
+      290.3737487792969,
+      -160.956787109375,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.094",
+      "VAST_ExcavatedWall.047"
+    ],
+    "samples": 2,
+    "position": [
+      517.7999267578125,
+      -86.64999389648438,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.095",
+      "VAST_PorticoBase.015"
+    ],
+    "samples": 2,
+    "position": [
+      -24.0,
+      365.0,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_INSULA_2_6_AmphoraFoot.001",
+      "VAST_INSULA_2_6_AmphoraFoot.002"
+    ],
+    "samples": 2,
+    "position": [
+      -342.9618225097656,
+      -331.46527099609375,
+      10.59999942779541
+    ]
+  },
+  {
+    "objects": [
+      "STREET_OuterDecumanus",
+      "VAST_AshDrift.027"
+    ],
+    "samples": 1,
+    "position": [
+      -157.40664672851562,
+      -408.06146240234375,
+      8.033000946044922
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.068",
+      "VAST_ExcavatedWall.034"
+    ],
+    "samples": 1,
+    "position": [
+      -130.6015625,
+      -454.8688049316406,
+      7.997389316558838
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.088",
+      "VAST_ExcavatedWall.006"
+    ],
+    "samples": 1,
+    "position": [
+      314.3239440917969,
+      349.0093078613281,
+      8.000558853149414
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.111",
+      "VAST_ExcavatedWall.015"
+    ],
+    "samples": 1,
+    "position": [
+      -247.7042236328125,
+      455.7563781738281,
+      7.991751194000244
+    ]
+  },
+  {
+    "objects": [
+      "BATHS_Floor",
+      "VAST_AshDrift.143"
+    ],
+    "samples": 1,
+    "position": [
+      329.3940734863281,
+      338.5000915527344,
+      8.011669158935547
+    ]
+  },
+  {
+    "objects": [
+      "FORUM_TileRoof",
+      "FORUM_TriangularPediment"
+    ],
+    "samples": 1,
+    "position": [
+      -358.2391357421875,
+      332.0500793457031,
+      39.68608474731445
+    ]
+  },
+  {
+    "objects": [
+      "BATHS_RedWall",
+      "VAST_AshDrift.143"
+    ],
+    "samples": 1,
+    "position": [
+      326.65008544921875,
+      348.2500915527344,
+      8.028350830078125
+    ]
+  },
+  {
+    "objects": [
+      "BATHS_Pilaster_Base.001",
+      "VAST_AshDrift.143"
+    ],
+    "samples": 1,
+    "position": [
+      326.65008544921875,
+      348.2500915527344,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "FORUM_TempleStep_0",
+      "VAST_INSULA_1_6_AtriumPool"
+    ],
+    "samples": 1,
+    "position": [
+      -334.8253479003906,
+      346.7217712402344,
+      8.870000839233398
+    ]
+  },
+  {
+    "objects": [
+      "FORUM_TempleStep_2",
+      "VAST_INSULA_1_6_AmphoraFoot"
+    ],
+    "samples": 1,
+    "position": [
+      -341.56121826171875,
+      342.8838806152344,
+      10.59999942779541
+    ]
+  },
+  {
+    "objects": [
+      "FORUM_TempleStep_2",
+      "VAST_INSULA_1_6_AmphoraFoot.002"
+    ],
+    "samples": 1,
+    "position": [
+      -341.6783447265625,
+      349.1502990722656,
+      10.59999942779541
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AshDrift.103",
+      "VAST_PorticoBase.013"
+    ],
+    "samples": 1,
+    "position": [
+      -24.0,
+      335.0,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AbandonedAmphora.008",
+      "VAST_AshDrift.078"
+    ],
+    "samples": 1,
+    "position": [
+      430.19464111328125,
+      179.20260620117188,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AbandonedAmphora.010",
+      "VAST_AshDrift.078"
+    ],
+    "samples": 1,
+    "position": [
+      428.9209899902344,
+      182.3550262451172,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AbandonedAmphora.015",
+      "VAST_AshDrift.120"
+    ],
+    "samples": 1,
+    "position": [
+      457.4385070800781,
+      259.861572265625,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AbandonedAmphora.176",
+      "VAST_AshDrift.087"
+    ],
+    "samples": 1,
+    "position": [
+      291.92315673828125,
+      -156.09889221191406,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "VAST_AbandonedAmphora.177",
+      "VAST_AshDrift.087"
+    ],
+    "samples": 1,
+    "position": [
+      294.4966125488281,
+      -155.58163452148438,
+      8.0
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal",
+      "ORE_CavernCrystal.001"
+    ],
+    "samples": 1,
+    "position": [
+      15.389019012451172,
+      20.22885513305664,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.001",
+      "ORE_CavernCrystal.002"
+    ],
+    "samples": 1,
+    "position": [
+      15.389019012451172,
+      20.22885513305664,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.002",
+      "ORE_CavernCrystal.003"
+    ],
+    "samples": 1,
+    "position": [
+      16.7973575592041,
+      20.236480712890625,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.005",
+      "ORE_CavernCrystal.006"
+    ],
+    "samples": 1,
+    "position": [
+      26.55694007873535,
+      35.60017776489258,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.006",
+      "ORE_CavernCrystal.007"
+    ],
+    "samples": 1,
+    "position": [
+      26.55694007873535,
+      35.60017776489258,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.007",
+      "ORE_CavernCrystal.008"
+    ],
+    "samples": 1,
+    "position": [
+      27.96527862548828,
+      35.60780334472656,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.010",
+      "ORE_CavernCrystal.011"
+    ],
+    "samples": 1,
+    "position": [
+      -19.531038284301758,
+      14.698060989379883,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.011",
+      "ORE_CavernCrystal.012"
+    ],
+    "samples": 1,
+    "position": [
+      -19.531038284301758,
+      14.698060989379883,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.012",
+      "ORE_CavernCrystal.013"
+    ],
+    "samples": 1,
+    "position": [
+      -18.122697830200195,
+      14.705687522888184,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.015",
+      "ORE_CavernCrystal.016"
+    ],
+    "samples": 1,
+    "position": [
+      -34.90235900878906,
+      25.865982055664062,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.016",
+      "ORE_CavernCrystal.017"
+    ],
+    "samples": 1,
+    "position": [
+      -34.90235900878906,
+      25.865982055664062,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.017",
+      "ORE_CavernCrystal.018"
+    ],
+    "samples": 1,
+    "position": [
+      -33.494022369384766,
+      25.873607635498047,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.020",
+      "ORE_CavernCrystal.021"
+    ],
+    "samples": 1,
+    "position": [
+      -14.000245094299316,
+      -20.221996307373047,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.021",
+      "ORE_CavernCrystal.022"
+    ],
+    "samples": 1,
+    "position": [
+      -14.000245094299316,
+      -20.221996307373047,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.022",
+      "ORE_CavernCrystal.023"
+    ],
+    "samples": 1,
+    "position": [
+      -12.591903686523438,
+      -20.214370727539062,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.025",
+      "ORE_CavernCrystal.026"
+    ],
+    "samples": 1,
+    "position": [
+      -25.168161392211914,
+      -35.593318939208984,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.026",
+      "ORE_CavernCrystal.027"
+    ],
+    "samples": 1,
+    "position": [
+      -25.168161392211914,
+      -35.593318939208984,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.027",
+      "ORE_CavernCrystal.028"
+    ],
+    "samples": 1,
+    "position": [
+      -23.759824752807617,
+      -35.585693359375,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.030",
+      "ORE_CavernCrystal.031"
+    ],
+    "samples": 1,
+    "position": [
+      20.919815063476562,
+      -14.691202163696289,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.031",
+      "ORE_CavernCrystal.032"
+    ],
+    "samples": 1,
+    "position": [
+      20.919815063476562,
+      -14.691202163696289,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.032",
+      "ORE_CavernCrystal.033"
+    ],
+    "samples": 1,
+    "position": [
+      22.328153610229492,
+      -14.683577537536621,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.035",
+      "ORE_CavernCrystal.036"
+    ],
+    "samples": 1,
+    "position": [
+      36.2911376953125,
+      -25.859121322631836,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.036",
+      "ORE_CavernCrystal.037"
+    ],
+    "samples": 1,
+    "position": [
+      36.2911376953125,
+      -25.859121322631836,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "ORE_CavernCrystal.037",
+      "ORE_CavernCrystal.038"
+    ],
+    "samples": 1,
+    "position": [
+      37.6994743347168,
+      -25.851499557495117,
+      41.400001525878906
+    ]
+  },
+  {
+    "objects": [
+      "CAVERN_LowerFloor",
+      "ESCAPE_E_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      81.26345825195312,
+      0.3253030776977539,
+      41.0
+    ]
+  },
+  {
+    "objects": [
+      "CAVERN_LowerFloor",
+      "ESCAPE_N_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      -0.3253030776977539,
+      81.26345825195312,
+      41.0
+    ]
+  },
+  {
+    "objects": [
+      "CAVERN_LowerFloor",
+      "ESCAPE_W_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      -81.26345825195312,
+      -0.3253030776977539,
+      41.0
+    ]
+  },
+  {
+    "objects": [
+      "CAVERN_LowerFloor",
+      "ESCAPE_S_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      0.3253030776977539,
+      -81.26345825195312,
+      41.0
+    ]
+  }
+]

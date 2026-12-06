@@ -1,0 +1,487 @@
+{
+  "levels": {
+    "0": {
+      "floor_area_studs2": 268688,
+      "free_samples": 54219,
+      "connected_samples": 54190,
+      "isolated_samples": 29,
+      "connected_percent": 99.95
+    },
+    "16": {
+      "floor_area_studs2": 165880,
+      "free_samples": 32119,
+      "connected_samples": 32115,
+      "isolated_samples": 4,
+      "connected_percent": 99.99
+    }
+  },
+  "rooms": [
+    {
+      "room": "E01 / Empty reception",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "E02 / Door interference",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "doors",
+      "props": 54
+    },
+    {
+      "room": "E03 / Furniture repository",
+      "reachable": true,
+      "connected_free_percent": 99.64,
+      "theme": "pile",
+      "props": 33
+    },
+    {
+      "room": "E04 / Vacant hall",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "E05 / Desks without work",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "desks",
+      "props": 12
+    },
+    {
+      "room": "E06 / Chair accumulation",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "chairs",
+      "props": 22
+    },
+    {
+      "room": "E07 / One small box",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "tiny_box",
+      "props": 1
+    },
+    {
+      "room": "N01 / Waiting forever",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "waiting",
+      "props": 11
+    },
+    {
+      "room": "N02 / Misplaced wardrobes",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "phased",
+      "props": 13
+    },
+    {
+      "room": "N03 / Nothing here",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "N04 / Single chair",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "lonely_chair",
+      "props": 1
+    },
+    {
+      "room": "N05 / Archive overflow",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 46
+    },
+    {
+      "room": "N06 / Empty returns",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "N07 / Repeating cubicles",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "cubicles",
+      "props": 13
+    },
+    {
+      "room": "N08 / Meeting adjourned",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "meeting",
+      "props": 7
+    },
+    {
+      "room": "W01 / Misaligned storage",
+      "reachable": true,
+      "connected_free_percent": 96.77,
+      "theme": "phased",
+      "props": 24
+    },
+    {
+      "room": "W02 / Large vacancy",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "W03 / Furniture compression",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "pile",
+      "props": 38
+    },
+    {
+      "room": "W04 / Unassigned room",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "W05 / Chairs facing nowhere",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "chairs",
+      "props": 31
+    },
+    {
+      "room": "W06 / Domestic storage",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 29
+    },
+    {
+      "room": "W07 / Empty annex",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "S01 / Vacant utility",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "S02 / Offset workstations",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "desks",
+      "props": 6
+    },
+    {
+      "room": "S03 / Long meeting",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "meeting",
+      "props": 14
+    },
+    {
+      "room": "S04 / Unused department",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "S05 / Buried furniture",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "phased",
+      "props": 23
+    },
+    {
+      "room": "S06 / Cabinet queue",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 25
+    },
+    {
+      "room": "S07 / Filing drift",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 15
+    },
+    {
+      "room": "E08 / Wrong waiting room",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "waiting",
+      "props": 12
+    },
+    {
+      "room": "E09 / Empty conference",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "W08 / Copy department",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "desks",
+      "props": 7
+    },
+    {
+      "room": "W09 / One table",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "lonely_table",
+      "props": 1
+    },
+    {
+      "room": "U01 / Displaced lounge",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "waiting",
+      "props": 16
+    },
+    {
+      "room": "U02 / Upper workstations",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "desks",
+      "props": 10
+    },
+    {
+      "room": "U03 / Empty balcony office",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "U04 / Tall cupboards",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "phased",
+      "props": 24
+    },
+    {
+      "room": "U05 / Late meeting",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "meeting",
+      "props": 15
+    },
+    {
+      "room": "U06 / Document mountain",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "pile",
+      "props": 42
+    },
+    {
+      "room": "U07 / No assignment",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "U08 / Bare office",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "U09 / Repeated desks",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "cubicles",
+      "props": 15
+    },
+    {
+      "room": "U10 / Cabinet warehouse",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 31
+    },
+    {
+      "room": "U11 / Misplaced doors",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "doors",
+      "props": 38
+    },
+    {
+      "room": "U12 / One chair upstairs",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "lonely_chair",
+      "props": 1
+    },
+    {
+      "room": "U13 / Empty north office",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "U14 / Sealed files",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 20
+    },
+    {
+      "room": "U15 / Furniture drift",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "phased",
+      "props": 26
+    },
+    {
+      "room": "U16 / Waiting room 16",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "waiting",
+      "props": 15
+    },
+    {
+      "room": "U17 / Empty intersection",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    },
+    {
+      "room": "U18 / Incorrect meeting",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "meeting",
+      "props": 14
+    },
+    {
+      "room": "U19 / Archive stacks",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "archive",
+      "props": 17
+    },
+    {
+      "room": "U20 / Rooms repeated",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "desks",
+      "props": 10
+    },
+    {
+      "room": "U21 / Empty northwest",
+      "reachable": true,
+      "connected_free_percent": 100.0,
+      "theme": "empty",
+      "props": 0
+    }
+  ],
+  "all_rooms_reachable": true,
+  "spawns": [
+    {
+      "name": "SPAWN_01",
+      "distance": 89.74,
+      "walk_seconds": 4.99
+    },
+    {
+      "name": "SPAWN_02",
+      "distance": 92.08,
+      "walk_seconds": 5.12
+    },
+    {
+      "name": "SPAWN_03",
+      "distance": 89.94,
+      "walk_seconds": 5.0
+    },
+    {
+      "name": "SPAWN_04",
+      "distance": 90.08,
+      "walk_seconds": 5.0
+    }
+  ],
+  "spawn_spread_studs": 2.34,
+  "stairs": [
+    {
+      "name": "ANNEX EAST",
+      "ends": [
+        {
+          "level": 0,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        },
+        {
+          "level": 16,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "ANNEX WEST",
+      "ends": [
+        {
+          "level": 0,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        },
+        {
+          "level": 16,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "ANNEX NORTH",
+      "ends": [
+        {
+          "level": 0,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        },
+        {
+          "level": 16,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "ANNEX SOUTH",
+      "ends": [
+        {
+          "level": 0,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        },
+        {
+          "level": 16,
+          "nearest_reachable_gap": 1.41,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "empty_room_intrusions": [],
+  "courtyard_preserved": true,
+  "note": "Two-stud grid, player radius 1.25, avatar clearance 5.4. Conservative furniture bounding boxes can create isolated pockets. Runtime movement and collision fidelity still require Studio tests."
+}

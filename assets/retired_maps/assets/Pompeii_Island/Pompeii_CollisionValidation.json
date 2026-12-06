@@ -1,0 +1,1777 @@
+{
+  "passed": true,
+  "native_parts": 8427,
+  "precise_meshes": 0,
+  "checks": [
+    {
+      "check": "Native transforms are proper rotations",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Native collider dimensions valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SPAWN_E_01 support",
+      "passed": true,
+      "detail": "<Vector (205.0000, 0.0000, 8.4500)>"
+    },
+    {
+      "check": "SPAWN_E_01 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "SPAWN_N_01 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 205.0000, 8.4500)>"
+    },
+    {
+      "check": "SPAWN_N_01 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "SPAWN_W_01 support",
+      "passed": true,
+      "detail": "<Vector (-205.0000, 0.0000, 8.4500)>"
+    },
+    {
+      "check": "SPAWN_W_01 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "SPAWN_S_01 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -205.0000, 8.4500)>"
+    },
+    {
+      "check": "SPAWN_S_01 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 2 support",
+      "passed": true,
+      "detail": "<Vector (113.3143, 3.7095, 10.4795)>"
+    },
+    {
+      "check": "Ascent E 2 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 6 support",
+      "passed": true,
+      "detail": "<Vector (109.5947, 10.7941, 14.2867)>"
+    },
+    {
+      "check": "Ascent E 6 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 10 support",
+      "passed": true,
+      "detail": "<Vector (105.4475, 17.4095, 18.0942)>"
+    },
+    {
+      "check": "Ascent E 10 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 14 support",
+      "passed": true,
+      "detail": "<Vector (100.9180, 23.5308, 21.9021)>"
+    },
+    {
+      "check": "Ascent E 14 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 18 support",
+      "passed": true,
+      "detail": "<Vector (96.0529, 29.1373, 25.7103)>"
+    },
+    {
+      "check": "Ascent E 18 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 22 support",
+      "passed": true,
+      "detail": "<Vector (90.8999, 34.2123, 29.5188)>"
+    },
+    {
+      "check": "Ascent E 22 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 26 support",
+      "passed": true,
+      "detail": "<Vector (85.5073, 38.7429, 33.3279)>"
+    },
+    {
+      "check": "Ascent E 26 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 30 support",
+      "passed": true,
+      "detail": "<Vector (79.9241, 42.7203, 37.1373)>"
+    },
+    {
+      "check": "Ascent E 30 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 34 support",
+      "passed": true,
+      "detail": "<Vector (74.1990, 46.1399, 40.9473)>"
+    },
+    {
+      "check": "Ascent E 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 38 support",
+      "passed": true,
+      "detail": "<Vector (68.3807, 49.0009, 44.7579)>"
+    },
+    {
+      "check": "Ascent E 38 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 42 support",
+      "passed": true,
+      "detail": "<Vector (62.5172, 51.3066, 48.5691)>"
+    },
+    {
+      "check": "Ascent E 42 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 46 support",
+      "passed": true,
+      "detail": "<Vector (56.6557, 53.0639, 52.3809)>"
+    },
+    {
+      "check": "Ascent E 46 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 50 support",
+      "passed": true,
+      "detail": "<Vector (50.8422, 54.2836, 56.1936)>"
+    },
+    {
+      "check": "Ascent E 50 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 54 support",
+      "passed": true,
+      "detail": "<Vector (45.1212, 54.9804, 60.0070)>"
+    },
+    {
+      "check": "Ascent E 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 58 support",
+      "passed": true,
+      "detail": "<Vector (39.5357, 55.1720, 63.8214)>"
+    },
+    {
+      "check": "Ascent E 58 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 62 support",
+      "passed": true,
+      "detail": "<Vector (34.1264, 54.8797, 67.6368)>"
+    },
+    {
+      "check": "Ascent E 62 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 66 support",
+      "passed": true,
+      "detail": "<Vector (28.9320, 54.1279, 71.4533)>"
+    },
+    {
+      "check": "Ascent E 66 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 70 support",
+      "passed": true,
+      "detail": "<Vector (23.9886, 52.9440, 75.2710)>"
+    },
+    {
+      "check": "Ascent E 70 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 74 support",
+      "passed": true,
+      "detail": "<Vector (19.3297, 51.3578, 79.0900)>"
+    },
+    {
+      "check": "Ascent E 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent E 78 support",
+      "passed": true,
+      "detail": "<Vector (14.9859, 49.4020, 80.1400)>"
+    },
+    {
+      "check": "Ascent E 78 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 2 support",
+      "passed": true,
+      "detail": "<Vector (-3.7095, 113.3143, 10.4795)>"
+    },
+    {
+      "check": "Ascent N 2 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 6 support",
+      "passed": true,
+      "detail": "<Vector (-10.7941, 109.5947, 14.2867)>"
+    },
+    {
+      "check": "Ascent N 6 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 10 support",
+      "passed": true,
+      "detail": "<Vector (-17.4095, 105.4475, 18.0942)>"
+    },
+    {
+      "check": "Ascent N 10 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 14 support",
+      "passed": true,
+      "detail": "<Vector (-23.5308, 100.9180, 21.9021)>"
+    },
+    {
+      "check": "Ascent N 14 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 18 support",
+      "passed": true,
+      "detail": "<Vector (-29.1373, 96.0529, 25.7103)>"
+    },
+    {
+      "check": "Ascent N 18 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 22 support",
+      "passed": true,
+      "detail": "<Vector (-34.2123, 90.8999, 29.5188)>"
+    },
+    {
+      "check": "Ascent N 22 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 26 support",
+      "passed": true,
+      "detail": "<Vector (-38.7429, 85.5073, 33.3279)>"
+    },
+    {
+      "check": "Ascent N 26 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 30 support",
+      "passed": true,
+      "detail": "<Vector (-42.7203, 79.9241, 37.1373)>"
+    },
+    {
+      "check": "Ascent N 30 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 34 support",
+      "passed": true,
+      "detail": "<Vector (-46.1399, 74.1990, 40.9473)>"
+    },
+    {
+      "check": "Ascent N 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 38 support",
+      "passed": true,
+      "detail": "<Vector (-49.0009, 68.3807, 44.7579)>"
+    },
+    {
+      "check": "Ascent N 38 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 42 support",
+      "passed": true,
+      "detail": "<Vector (-51.3066, 62.5172, 48.5691)>"
+    },
+    {
+      "check": "Ascent N 42 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 46 support",
+      "passed": true,
+      "detail": "<Vector (-53.0639, 56.6557, 52.3809)>"
+    },
+    {
+      "check": "Ascent N 46 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 50 support",
+      "passed": true,
+      "detail": "<Vector (-54.2836, 50.8422, 56.1936)>"
+    },
+    {
+      "check": "Ascent N 50 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 54 support",
+      "passed": true,
+      "detail": "<Vector (-54.9804, 45.1212, 60.0070)>"
+    },
+    {
+      "check": "Ascent N 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 58 support",
+      "passed": true,
+      "detail": "<Vector (-55.1720, 39.5357, 63.8214)>"
+    },
+    {
+      "check": "Ascent N 58 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 62 support",
+      "passed": true,
+      "detail": "<Vector (-54.8797, 34.1264, 67.6368)>"
+    },
+    {
+      "check": "Ascent N 62 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 66 support",
+      "passed": true,
+      "detail": "<Vector (-54.1279, 28.9320, 71.4533)>"
+    },
+    {
+      "check": "Ascent N 66 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 70 support",
+      "passed": true,
+      "detail": "<Vector (-52.9440, 23.9886, 75.2710)>"
+    },
+    {
+      "check": "Ascent N 70 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 74 support",
+      "passed": true,
+      "detail": "<Vector (-51.3578, 19.3297, 79.0900)>"
+    },
+    {
+      "check": "Ascent N 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent N 78 support",
+      "passed": true,
+      "detail": "<Vector (-49.4020, 14.9859, 80.1400)>"
+    },
+    {
+      "check": "Ascent N 78 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 2 support",
+      "passed": true,
+      "detail": "<Vector (-113.3143, -3.7095, 10.4795)>"
+    },
+    {
+      "check": "Ascent W 2 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 6 support",
+      "passed": true,
+      "detail": "<Vector (-109.5947, -10.7941, 14.2867)>"
+    },
+    {
+      "check": "Ascent W 6 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 10 support",
+      "passed": true,
+      "detail": "<Vector (-105.4475, -17.4095, 18.0942)>"
+    },
+    {
+      "check": "Ascent W 10 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 14 support",
+      "passed": true,
+      "detail": "<Vector (-100.9180, -23.5308, 21.9021)>"
+    },
+    {
+      "check": "Ascent W 14 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 18 support",
+      "passed": true,
+      "detail": "<Vector (-96.0529, -29.1373, 25.7103)>"
+    },
+    {
+      "check": "Ascent W 18 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 22 support",
+      "passed": true,
+      "detail": "<Vector (-90.8999, -34.2123, 29.5188)>"
+    },
+    {
+      "check": "Ascent W 22 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 26 support",
+      "passed": true,
+      "detail": "<Vector (-85.5073, -38.7429, 33.3279)>"
+    },
+    {
+      "check": "Ascent W 26 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 30 support",
+      "passed": true,
+      "detail": "<Vector (-79.9241, -42.7203, 37.1373)>"
+    },
+    {
+      "check": "Ascent W 30 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 34 support",
+      "passed": true,
+      "detail": "<Vector (-74.1990, -46.1399, 40.9473)>"
+    },
+    {
+      "check": "Ascent W 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 38 support",
+      "passed": true,
+      "detail": "<Vector (-68.3807, -49.0009, 44.7579)>"
+    },
+    {
+      "check": "Ascent W 38 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 42 support",
+      "passed": true,
+      "detail": "<Vector (-62.5172, -51.3066, 48.5691)>"
+    },
+    {
+      "check": "Ascent W 42 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 46 support",
+      "passed": true,
+      "detail": "<Vector (-56.6557, -53.0639, 52.3809)>"
+    },
+    {
+      "check": "Ascent W 46 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 50 support",
+      "passed": true,
+      "detail": "<Vector (-50.8422, -54.2836, 56.1936)>"
+    },
+    {
+      "check": "Ascent W 50 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 54 support",
+      "passed": true,
+      "detail": "<Vector (-45.1212, -54.9804, 60.0070)>"
+    },
+    {
+      "check": "Ascent W 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 58 support",
+      "passed": true,
+      "detail": "<Vector (-39.5357, -55.1720, 63.8214)>"
+    },
+    {
+      "check": "Ascent W 58 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 62 support",
+      "passed": true,
+      "detail": "<Vector (-34.1264, -54.8797, 67.6368)>"
+    },
+    {
+      "check": "Ascent W 62 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 66 support",
+      "passed": true,
+      "detail": "<Vector (-28.9320, -54.1279, 71.4533)>"
+    },
+    {
+      "check": "Ascent W 66 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 70 support",
+      "passed": true,
+      "detail": "<Vector (-23.9886, -52.9440, 75.2710)>"
+    },
+    {
+      "check": "Ascent W 70 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 74 support",
+      "passed": true,
+      "detail": "<Vector (-19.3297, -51.3578, 79.0900)>"
+    },
+    {
+      "check": "Ascent W 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent W 78 support",
+      "passed": true,
+      "detail": "<Vector (-14.9859, -49.4020, 80.1400)>"
+    },
+    {
+      "check": "Ascent W 78 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 2 support",
+      "passed": true,
+      "detail": "<Vector (3.7095, -113.3143, 10.4795)>"
+    },
+    {
+      "check": "Ascent S 2 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 6 support",
+      "passed": true,
+      "detail": "<Vector (10.7941, -109.5947, 14.2867)>"
+    },
+    {
+      "check": "Ascent S 6 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 10 support",
+      "passed": true,
+      "detail": "<Vector (17.4095, -105.4475, 18.0942)>"
+    },
+    {
+      "check": "Ascent S 10 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 14 support",
+      "passed": true,
+      "detail": "<Vector (23.5308, -100.9180, 21.9021)>"
+    },
+    {
+      "check": "Ascent S 14 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 18 support",
+      "passed": true,
+      "detail": "<Vector (29.1373, -96.0529, 25.7103)>"
+    },
+    {
+      "check": "Ascent S 18 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 22 support",
+      "passed": true,
+      "detail": "<Vector (34.2123, -90.8999, 29.5188)>"
+    },
+    {
+      "check": "Ascent S 22 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 26 support",
+      "passed": true,
+      "detail": "<Vector (38.7429, -85.5073, 33.3279)>"
+    },
+    {
+      "check": "Ascent S 26 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 30 support",
+      "passed": true,
+      "detail": "<Vector (42.7203, -79.9241, 37.1373)>"
+    },
+    {
+      "check": "Ascent S 30 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 34 support",
+      "passed": true,
+      "detail": "<Vector (46.1399, -74.1990, 40.9473)>"
+    },
+    {
+      "check": "Ascent S 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 38 support",
+      "passed": true,
+      "detail": "<Vector (49.0009, -68.3807, 44.7579)>"
+    },
+    {
+      "check": "Ascent S 38 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 42 support",
+      "passed": true,
+      "detail": "<Vector (51.3066, -62.5172, 48.5691)>"
+    },
+    {
+      "check": "Ascent S 42 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 46 support",
+      "passed": true,
+      "detail": "<Vector (53.0639, -56.6557, 52.3809)>"
+    },
+    {
+      "check": "Ascent S 46 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 50 support",
+      "passed": true,
+      "detail": "<Vector (54.2836, -50.8422, 56.1936)>"
+    },
+    {
+      "check": "Ascent S 50 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 54 support",
+      "passed": true,
+      "detail": "<Vector (54.9804, -45.1212, 60.0070)>"
+    },
+    {
+      "check": "Ascent S 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 58 support",
+      "passed": true,
+      "detail": "<Vector (55.1720, -39.5357, 63.8214)>"
+    },
+    {
+      "check": "Ascent S 58 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 62 support",
+      "passed": true,
+      "detail": "<Vector (54.8797, -34.1264, 67.6368)>"
+    },
+    {
+      "check": "Ascent S 62 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 66 support",
+      "passed": true,
+      "detail": "<Vector (54.1279, -28.9320, 71.4533)>"
+    },
+    {
+      "check": "Ascent S 66 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 70 support",
+      "passed": true,
+      "detail": "<Vector (52.9440, -23.9886, 75.2710)>"
+    },
+    {
+      "check": "Ascent S 70 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 74 support",
+      "passed": true,
+      "detail": "<Vector (51.3578, -19.3297, 79.0900)>"
+    },
+    {
+      "check": "Ascent S 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Ascent S 78 support",
+      "passed": true,
+      "detail": "<Vector (49.4020, -14.9859, 80.1400)>"
+    },
+    {
+      "check": "Ascent S 78 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 1 support",
+      "passed": true,
+      "detail": "<Vector (26.4616, 1.4254, 56.0000)>"
+    },
+    {
+      "check": "Inner cave E 1 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 3 support",
+      "passed": true,
+      "detail": "<Vector (26.1554, 4.2597, 56.0000)>"
+    },
+    {
+      "check": "Inner cave E 3 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 5 support",
+      "passed": true,
+      "detail": "<Vector (25.5465, 7.0447, 55.5213)>"
+    },
+    {
+      "check": "Inner cave E 5 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 7 support",
+      "passed": true,
+      "detail": "<Vector (24.6419, 9.7481, 54.5213)>"
+    },
+    {
+      "check": "Inner cave E 7 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 9 support",
+      "passed": true,
+      "detail": "<Vector (23.4522, 12.3388, 53.5213)>"
+    },
+    {
+      "check": "Inner cave E 9 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 11 support",
+      "passed": true,
+      "detail": "<Vector (21.9910, 14.7866, 52.5213)>"
+    },
+    {
+      "check": "Inner cave E 11 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 13 support",
+      "passed": true,
+      "detail": "<Vector (20.2754, 17.0634, 51.5213)>"
+    },
+    {
+      "check": "Inner cave E 13 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 15 support",
+      "passed": true,
+      "detail": "<Vector (18.3251, 19.1426, 50.5213)>"
+    },
+    {
+      "check": "Inner cave E 15 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 17 support",
+      "passed": true,
+      "detail": "<Vector (16.1627, 21.0004, 49.5213)>"
+    },
+    {
+      "check": "Inner cave E 17 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 19 support",
+      "passed": true,
+      "detail": "<Vector (13.8133, 22.6151, 48.5213)>"
+    },
+    {
+      "check": "Inner cave E 19 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 21 support",
+      "passed": true,
+      "detail": "<Vector (11.3041, 23.9681, 47.5213)>"
+    },
+    {
+      "check": "Inner cave E 21 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave E 23 support",
+      "passed": true,
+      "detail": "<Vector (8.6640, 25.0437, 46.5213)>"
+    },
+    {
+      "check": "Inner cave E 23 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Identical rotated descent E",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "One-way descent drop E",
+      "passed": true,
+      "detail": "<Vector (4.2024, 26.1647, 28.0000)>"
+    },
+    {
+      "check": "Inner cave N 1 support",
+      "passed": true,
+      "detail": "<Vector (-1.4254, 26.4616, 56.0000)>"
+    },
+    {
+      "check": "Inner cave N 1 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 3 support",
+      "passed": true,
+      "detail": "<Vector (-4.2597, 26.1554, 56.0000)>"
+    },
+    {
+      "check": "Inner cave N 3 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 5 support",
+      "passed": true,
+      "detail": "<Vector (-7.0447, 25.5465, 55.5213)>"
+    },
+    {
+      "check": "Inner cave N 5 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 7 support",
+      "passed": true,
+      "detail": "<Vector (-9.7481, 24.6419, 54.5213)>"
+    },
+    {
+      "check": "Inner cave N 7 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 9 support",
+      "passed": true,
+      "detail": "<Vector (-12.3388, 23.4522, 53.5213)>"
+    },
+    {
+      "check": "Inner cave N 9 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 11 support",
+      "passed": true,
+      "detail": "<Vector (-14.7866, 21.9910, 52.5213)>"
+    },
+    {
+      "check": "Inner cave N 11 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 13 support",
+      "passed": true,
+      "detail": "<Vector (-17.0634, 20.2754, 51.5213)>"
+    },
+    {
+      "check": "Inner cave N 13 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 15 support",
+      "passed": true,
+      "detail": "<Vector (-19.1426, 18.3251, 50.5213)>"
+    },
+    {
+      "check": "Inner cave N 15 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 17 support",
+      "passed": true,
+      "detail": "<Vector (-21.0004, 16.1627, 49.5213)>"
+    },
+    {
+      "check": "Inner cave N 17 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 19 support",
+      "passed": true,
+      "detail": "<Vector (-22.6151, 13.8133, 48.5213)>"
+    },
+    {
+      "check": "Inner cave N 19 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 21 support",
+      "passed": true,
+      "detail": "<Vector (-23.9681, 11.3041, 47.5213)>"
+    },
+    {
+      "check": "Inner cave N 21 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave N 23 support",
+      "passed": true,
+      "detail": "<Vector (-25.0437, 8.6640, 46.5213)>"
+    },
+    {
+      "check": "Inner cave N 23 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Identical rotated descent N",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "One-way descent drop N",
+      "passed": true,
+      "detail": "<Vector (-26.1647, 4.2024, 28.0000)>"
+    },
+    {
+      "check": "Inner cave W 1 support",
+      "passed": true,
+      "detail": "<Vector (-26.4616, -1.4254, 56.0000)>"
+    },
+    {
+      "check": "Inner cave W 1 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 3 support",
+      "passed": true,
+      "detail": "<Vector (-26.1554, -4.2597, 56.0000)>"
+    },
+    {
+      "check": "Inner cave W 3 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 5 support",
+      "passed": true,
+      "detail": "<Vector (-25.5465, -7.0447, 55.5213)>"
+    },
+    {
+      "check": "Inner cave W 5 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 7 support",
+      "passed": true,
+      "detail": "<Vector (-24.6419, -9.7481, 54.5213)>"
+    },
+    {
+      "check": "Inner cave W 7 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 9 support",
+      "passed": true,
+      "detail": "<Vector (-23.4522, -12.3388, 53.5213)>"
+    },
+    {
+      "check": "Inner cave W 9 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 11 support",
+      "passed": true,
+      "detail": "<Vector (-21.9910, -14.7866, 52.5213)>"
+    },
+    {
+      "check": "Inner cave W 11 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 13 support",
+      "passed": true,
+      "detail": "<Vector (-20.2754, -17.0634, 51.5213)>"
+    },
+    {
+      "check": "Inner cave W 13 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 15 support",
+      "passed": true,
+      "detail": "<Vector (-18.3251, -19.1426, 50.5213)>"
+    },
+    {
+      "check": "Inner cave W 15 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 17 support",
+      "passed": true,
+      "detail": "<Vector (-16.1627, -21.0004, 49.5213)>"
+    },
+    {
+      "check": "Inner cave W 17 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 19 support",
+      "passed": true,
+      "detail": "<Vector (-13.8133, -22.6151, 48.5213)>"
+    },
+    {
+      "check": "Inner cave W 19 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 21 support",
+      "passed": true,
+      "detail": "<Vector (-11.3041, -23.9681, 47.5213)>"
+    },
+    {
+      "check": "Inner cave W 21 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave W 23 support",
+      "passed": true,
+      "detail": "<Vector (-8.6640, -25.0437, 46.5213)>"
+    },
+    {
+      "check": "Inner cave W 23 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Identical rotated descent W",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "One-way descent drop W",
+      "passed": true,
+      "detail": "<Vector (-4.2024, -26.1647, 28.0000)>"
+    },
+    {
+      "check": "Inner cave S 1 support",
+      "passed": true,
+      "detail": "<Vector (1.4254, -26.4616, 56.0000)>"
+    },
+    {
+      "check": "Inner cave S 1 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 3 support",
+      "passed": true,
+      "detail": "<Vector (4.2597, -26.1554, 56.0000)>"
+    },
+    {
+      "check": "Inner cave S 3 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 5 support",
+      "passed": true,
+      "detail": "<Vector (7.0447, -25.5465, 55.5213)>"
+    },
+    {
+      "check": "Inner cave S 5 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 7 support",
+      "passed": true,
+      "detail": "<Vector (9.7481, -24.6419, 54.5213)>"
+    },
+    {
+      "check": "Inner cave S 7 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 9 support",
+      "passed": true,
+      "detail": "<Vector (12.3388, -23.4522, 53.5213)>"
+    },
+    {
+      "check": "Inner cave S 9 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 11 support",
+      "passed": true,
+      "detail": "<Vector (14.7866, -21.9910, 52.5213)>"
+    },
+    {
+      "check": "Inner cave S 11 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 13 support",
+      "passed": true,
+      "detail": "<Vector (17.0634, -20.2754, 51.5213)>"
+    },
+    {
+      "check": "Inner cave S 13 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 15 support",
+      "passed": true,
+      "detail": "<Vector (19.1426, -18.3251, 50.5213)>"
+    },
+    {
+      "check": "Inner cave S 15 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 17 support",
+      "passed": true,
+      "detail": "<Vector (21.0004, -16.1627, 49.5213)>"
+    },
+    {
+      "check": "Inner cave S 17 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 19 support",
+      "passed": true,
+      "detail": "<Vector (22.6151, -13.8133, 48.5213)>"
+    },
+    {
+      "check": "Inner cave S 19 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 21 support",
+      "passed": true,
+      "detail": "<Vector (23.9681, -11.3041, 47.5213)>"
+    },
+    {
+      "check": "Inner cave S 21 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Inner cave S 23 support",
+      "passed": true,
+      "detail": "<Vector (25.0437, -8.6640, 46.5213)>"
+    },
+    {
+      "check": "Inner cave S 23 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Identical rotated descent S",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "One-way descent drop S",
+      "passed": true,
+      "detail": "<Vector (26.1647, -4.2024, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 34 support",
+      "passed": true,
+      "detail": "<Vector (34.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 44 support",
+      "passed": true,
+      "detail": "<Vector (44.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 44 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 54 support",
+      "passed": true,
+      "detail": "<Vector (54.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 64 support",
+      "passed": true,
+      "detail": "<Vector (64.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 64 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 74 support",
+      "passed": true,
+      "detail": "<Vector (74.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 84 support",
+      "passed": true,
+      "detail": "<Vector (84.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 84 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 91 support",
+      "passed": true,
+      "detail": "<Vector (91.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 91 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 108 support",
+      "passed": true,
+      "detail": "<Vector (108.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 108 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto E 118 support",
+      "passed": true,
+      "detail": "<Vector (118.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto E 118 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "E grotto has no blocking end wall",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "E exit drops to outside ground",
+      "passed": true,
+      "detail": "<Vector (123.0000, 0.0000, 8.4500)>"
+    },
+    {
+      "check": "Grotto N 34 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 34.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 44 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 44.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 44 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 54 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 54.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 64 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 64.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 64 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 74 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 74.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 84 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 84.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 84 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 91 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 91.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 91 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 108 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 108.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 108 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto N 118 support",
+      "passed": true,
+      "detail": "<Vector (0.0000, 118.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto N 118 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "N grotto has no blocking end wall",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "N exit drops to outside ground",
+      "passed": true,
+      "detail": "<Vector (0.0000, 123.0000, 8.4500)>"
+    },
+    {
+      "check": "Grotto W 34 support",
+      "passed": true,
+      "detail": "<Vector (-34.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 44 support",
+      "passed": true,
+      "detail": "<Vector (-44.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 44 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 54 support",
+      "passed": true,
+      "detail": "<Vector (-54.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 64 support",
+      "passed": true,
+      "detail": "<Vector (-64.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 64 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 74 support",
+      "passed": true,
+      "detail": "<Vector (-74.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 84 support",
+      "passed": true,
+      "detail": "<Vector (-84.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 84 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 91 support",
+      "passed": true,
+      "detail": "<Vector (-91.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 91 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 108 support",
+      "passed": true,
+      "detail": "<Vector (-108.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 108 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto W 118 support",
+      "passed": true,
+      "detail": "<Vector (-118.0000, 0.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto W 118 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "W grotto has no blocking end wall",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "W exit drops to outside ground",
+      "passed": true,
+      "detail": "<Vector (-123.0000, 0.0000, 8.4500)>"
+    },
+    {
+      "check": "Grotto S 34 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -34.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 34 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 44 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -44.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 44 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 54 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -54.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 54 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 64 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -64.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 64 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 74 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -74.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 74 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 84 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -84.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 84 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 91 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -91.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 91 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 108 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -108.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 108 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "Grotto S 118 support",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -118.0000, 28.0000)>"
+    },
+    {
+      "check": "Grotto S 118 headroom",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "S grotto has no blocking end wall",
+      "passed": true,
+      "detail": "None"
+    },
+    {
+      "check": "S exit drops to outside ground",
+      "passed": true,
+      "detail": "<Vector (-0.0000, -123.0000, 8.4500)>"
+    }
+  ]
+}

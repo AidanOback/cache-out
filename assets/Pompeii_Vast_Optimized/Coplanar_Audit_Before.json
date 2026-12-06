@@ -1,0 +1,50 @@
+[
+  {
+    "objects": [
+      "ESCAPE_E_GroundedCliff",
+      "ESCAPE_E_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      300.0,
+      0.0,
+      40.119998931884766
+    ]
+  },
+  {
+    "objects": [
+      "ESCAPE_N_GroundedCliff",
+      "ESCAPE_N_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      0.0,
+      300.0,
+      40.119998931884766
+    ]
+  },
+  {
+    "objects": [
+      "ESCAPE_W_GroundedCliff",
+      "ESCAPE_W_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      -300.0,
+      0.0,
+      40.119998931884766
+    ]
+  },
+  {
+    "objects": [
+      "ESCAPE_S_GroundedCliff",
+      "ESCAPE_S_RockFloor"
+    ],
+    "samples": 1,
+    "position": [
+      0.0,
+      -300.0,
+      40.119998931884766
+    ]
+  }
+]

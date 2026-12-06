@@ -1,0 +1,19 @@
+{
+  "unreachable_ground_cells": [],
+  "unreachable_upper_cells": 0,
+  "clearance_checks": 141,
+  "failed_checks": [],
+  "extraction_routes": [
+    {
+      "via": "WEST",
+      "approximate_studs": 281.82,
+      "walking_seconds_at_18": 15.66
+    },
+    {
+      "via": "EAST",
+      "approximate_studs": 216.65,
+      "walking_seconds_at_18": 12.04
+    }
+  ],
+  "spawn_route_spread_studs": 2.34
+}

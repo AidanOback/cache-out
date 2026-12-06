@@ -1,0 +1,1665 @@
+{
+  "resolution": 2048,
+  "material_count": 45,
+  "mesh_assets": 215,
+  "before_triangles": 407328,
+  "after_triangles": 712382,
+  "chunks": [
+    {
+      "name": "BR_-1_-1_0_0",
+      "triangles": 9726,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-1_-1_0_1",
+      "triangles": 1896,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-1_-1_1_0",
+      "triangles": 1400,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-1_2_0",
+      "triangles": 1065,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-1_3_0",
+      "triangles": 1065,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-1_4_0",
+      "triangles": 109,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-2_0_0",
+      "triangles": 4302,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-2_1_0",
+      "triangles": 8105,
+      "plane_error": 2.384185791015625e-07
+    },
+    {
+      "name": "BR_-1_-2_2_0",
+      "triangles": 238,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-3_-1_0",
+      "triangles": 12,
+      "plane_error": 7.450580596923828e-09
+    },
+    {
+      "name": "BR_-1_-3_0_0",
+      "triangles": 9122,
+      "plane_error": 2.384185791015625e-07
+    },
+    {
+      "name": "BR_-1_-3_1_0",
+      "triangles": 4845,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_-1_-3_2_0",
+      "triangles": 108,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-4_0_0",
+      "triangles": 1431,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_-4_1_0",
+      "triangles": 45,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_0_0_0",
+      "triangles": 9670,
+      "plane_error": 1.6984333512937155e-06
+    },
+    {
+      "name": "BR_-1_0_0_1",
+      "triangles": 4999,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-1_0_1_0",
+      "triangles": 4988,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_0_2_0",
+      "triangles": 1049,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_0_3_0",
+      "triangles": 839,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_0_4_0",
+      "triangles": 134,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_1_0_0",
+      "triangles": 7019,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-1_1_1_0",
+      "triangles": 3954,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_-1_1_2_0",
+      "triangles": 102,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_2_0_0",
+      "triangles": 3648,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_2_1_0",
+      "triangles": 8044,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-1_2_2_0",
+      "triangles": 232,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_3_0_0",
+      "triangles": 277,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_3_1_0",
+      "triangles": 611,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-1_3_2_0",
+      "triangles": 9,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_-1_0_0",
+      "triangles": 5049,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_-2_-1_1_0",
+      "triangles": 6121,
+      "plane_error": 5.960464477539063e-08
+    },
+    {
+      "name": "BR_-2_-1_2_0",
+      "triangles": 305,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_-2_0_0",
+      "triangles": 7226,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-2_-2_1_0",
+      "triangles": 6348,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_-2_-2_2_0",
+      "triangles": 246,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_-3_0_0",
+      "triangles": 8154,
+      "plane_error": 1.4901161193847656e-08
+    },
+    {
+      "name": "BR_-2_-3_1_0",
+      "triangles": 3526,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_-3_2_0",
+      "triangles": 118,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_-4_0_0",
+      "triangles": 2119,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_-2_-4_1_0",
+      "triangles": 16,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_0_0_0",
+      "triangles": 5382,
+      "plane_error": 7.450580596923828e-09
+    },
+    {
+      "name": "BR_-2_0_1_0",
+      "triangles": 6448,
+      "plane_error": 1.2665987014770508e-07
+    },
+    {
+      "name": "BR_-2_0_2_0",
+      "triangles": 144,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_1_-1_0",
+      "triangles": 2,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_1_0_0",
+      "triangles": 6975,
+      "plane_error": 4.76837158203125e-07
+    },
+    {
+      "name": "BR_-2_1_1_0",
+      "triangles": 4148,
+      "plane_error": 5.960464477539063e-08
+    },
+    {
+      "name": "BR_-2_1_2_0",
+      "triangles": 99,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_2_0_0",
+      "triangles": 4758,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-2_2_1_0",
+      "triangles": 6217,
+      "plane_error": 3.4570693969726562e-06
+    },
+    {
+      "name": "BR_-2_2_2_0",
+      "triangles": 212,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_3_0_0",
+      "triangles": 1166,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_3_1_0",
+      "triangles": 877,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-2_3_2_0",
+      "triangles": 8,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_-1_-1_0",
+      "triangles": 329,
+      "plane_error": 1.7881393432617188e-07
+    },
+    {
+      "name": "BR_-3_-1_0_0",
+      "triangles": 10218,
+      "plane_error": 6.079673767089844e-06
+    },
+    {
+      "name": "BR_-3_-1_0_1",
+      "triangles": 1804,
+      "plane_error": 4.656612873077393e-10
+    },
+    {
+      "name": "BR_-3_-1_1_0",
+      "triangles": 8214,
+      "plane_error": 8.702278137207031e-06
+    },
+    {
+      "name": "BR_-3_-1_2_0",
+      "triangles": 112,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_-2_0_0",
+      "triangles": 10523,
+      "plane_error": 1.6763806343078613e-07
+    },
+    {
+      "name": "BR_-3_-2_1_0",
+      "triangles": 7266,
+      "plane_error": 1.862645149230957e-07
+    },
+    {
+      "name": "BR_-3_-2_2_0",
+      "triangles": 271,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_-3_0_0",
+      "triangles": 4116,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_-3_1_0",
+      "triangles": 813,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_-3_2_0",
+      "triangles": 8,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_-4_0_0",
+      "triangles": 1994,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-3_-4_1_0",
+      "triangles": 63,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_0_0_0",
+      "triangles": 12742,
+      "plane_error": 4.964695108355954e-07
+    },
+    {
+      "name": "BR_-3_0_1_0",
+      "triangles": 7789,
+      "plane_error": 2.9153743525967e-06
+    },
+    {
+      "name": "BR_-3_0_2_0",
+      "triangles": 430,
+      "plane_error": 5.960464477539063e-08
+    },
+    {
+      "name": "BR_-3_1_-1_0",
+      "triangles": 254,
+      "plane_error": 1.1324882507324219e-06
+    },
+    {
+      "name": "BR_-3_1_0_0",
+      "triangles": 13160,
+      "plane_error": 4.887580871582031e-06
+    },
+    {
+      "name": "BR_-3_1_0_1",
+      "triangles": 126,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_1_1_0",
+      "triangles": 12110,
+      "plane_error": 6.4373016357421875e-06
+    },
+    {
+      "name": "BR_-3_1_1_1",
+      "triangles": 10576,
+      "plane_error": 5.304813385009766e-06
+    },
+    {
+      "name": "BR_-3_1_2_0",
+      "triangles": 1633,
+      "plane_error": 5.475434591062367e-06
+    },
+    {
+      "name": "BR_-3_2_0_0",
+      "triangles": 7366,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_2_1_0",
+      "triangles": 3822,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_2_2_0",
+      "triangles": 148,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_3_0_0",
+      "triangles": 218,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-3_3_1_0",
+      "triangles": 3,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_-1_0_0",
+      "triangles": 2816,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_-1_1_0",
+      "triangles": 5096,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-4_-1_2_0",
+      "triangles": 52,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_-2_0_0",
+      "triangles": 3187,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_-2_1_0",
+      "triangles": 3588,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-4_-2_2_0",
+      "triangles": 9,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_-3_0_0",
+      "triangles": 7424,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-4_-3_1_0",
+      "triangles": 169,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_0_0_0",
+      "triangles": 4203,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_-4_0_1_0",
+      "triangles": 1195,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-4_0_2_0",
+      "triangles": 81,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-4_1_-1_0",
+      "triangles": 366,
+      "plane_error": 1.7881393432617188e-06
+    },
+    {
+      "name": "BR_-4_1_0_0",
+      "triangles": 5175,
+      "plane_error": 2.86102294921875e-06
+    },
+    {
+      "name": "BR_-4_1_1_0",
+      "triangles": 4100,
+      "plane_error": 5.304813385009766e-06
+    },
+    {
+      "name": "BR_-4_1_2_0",
+      "triangles": 148,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_-4_2_-1_0",
+      "triangles": 100,
+      "plane_error": 5.882257028133608e-07
+    },
+    {
+      "name": "BR_-4_2_0_0",
+      "triangles": 4098,
+      "plane_error": 3.6670826375484467e-07
+    },
+    {
+      "name": "BR_-4_2_1_0",
+      "triangles": 2603,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_-4_2_2_0",
+      "triangles": 65,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_3_0_0",
+      "triangles": 928,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_-4_3_1_0",
+      "triangles": 10,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-1_0_0",
+      "triangles": 9630,
+      "plane_error": 1.274578181664765e-06
+    },
+    {
+      "name": "BR_0_-1_0_1",
+      "triangles": 6241,
+      "plane_error": 2.384185791015625e-07
+    },
+    {
+      "name": "BR_0_-1_1_0",
+      "triangles": 2025,
+      "plane_error": 5.684341886080802e-14
+    },
+    {
+      "name": "BR_0_-1_2_0",
+      "triangles": 1166,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-1_3_0",
+      "triangles": 1101,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-1_4_0",
+      "triangles": 152,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-2_0_0",
+      "triangles": 7066,
+      "plane_error": 3.725290298461914e-09
+    },
+    {
+      "name": "BR_0_-2_1_0",
+      "triangles": 8660,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_0_-2_2_0",
+      "triangles": 165,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-3_0_0",
+      "triangles": 9028,
+      "plane_error": 7.450580596923828e-08
+    },
+    {
+      "name": "BR_0_-3_1_0",
+      "triangles": 3763,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-3_2_0",
+      "triangles": 159,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_-4_0_0",
+      "triangles": 621,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_0_0_0",
+      "triangles": 8851,
+      "plane_error": 1.1920928955078125e-07
+    },
+    {
+      "name": "BR_0_0_1_0",
+      "triangles": 8634,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_0_0_2_0",
+      "triangles": 1112,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_0_3_0",
+      "triangles": 867,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_0_4_0",
+      "triangles": 109,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_1_0_0",
+      "triangles": 9241,
+      "plane_error": 1.8067657947540283e-07
+    },
+    {
+      "name": "BR_0_1_1_0",
+      "triangles": 7602,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_1_2_0",
+      "triangles": 263,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_2_-1_0",
+      "triangles": 217,
+      "plane_error": 1.4528632164001465e-07
+    },
+    {
+      "name": "BR_0_2_0_0",
+      "triangles": 9316,
+      "plane_error": 2.8014183044433594e-06
+    },
+    {
+      "name": "BR_0_2_1_0",
+      "triangles": 8486,
+      "plane_error": 2.0265579223632812e-06
+    },
+    {
+      "name": "BR_0_2_2_0",
+      "triangles": 206,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_3_0_0",
+      "triangles": 784,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_3_1_0",
+      "triangles": 401,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_0_3_2_0",
+      "triangles": 3,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_-1_0_0",
+      "triangles": 8897,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_1_-1_1_0",
+      "triangles": 6875,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_-1_2_0",
+      "triangles": 289,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_-2_-1_0",
+      "triangles": 12,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_1_-2_0_0",
+      "triangles": 11943,
+      "plane_error": 2.384185791015625e-07
+    },
+    {
+      "name": "BR_1_-2_1_0",
+      "triangles": 5156,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_1_-2_2_0",
+      "triangles": 82,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_-3_0_0",
+      "triangles": 7766,
+      "plane_error": 1.3262033462524414e-06
+    },
+    {
+      "name": "BR_1_-3_1_0",
+      "triangles": 11608,
+      "plane_error": 4.755391273647547e-06
+    },
+    {
+      "name": "BR_1_-3_1_1",
+      "triangles": 2556,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_-3_2_0",
+      "triangles": 223,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_-4_0_0",
+      "triangles": 1834,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_1_-4_1_0",
+      "triangles": 2145,
+      "plane_error": 3.725290298461914e-09
+    },
+    {
+      "name": "BR_1_-4_2_0",
+      "triangles": 11,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_0_-1_0",
+      "triangles": 36,
+      "plane_error": 1.6391277313232422e-07
+    },
+    {
+      "name": "BR_1_0_0_0",
+      "triangles": 9267,
+      "plane_error": 4.112720489501953e-06
+    },
+    {
+      "name": "BR_1_0_1_0",
+      "triangles": 10402,
+      "plane_error": 3.4868717193603516e-06
+    },
+    {
+      "name": "BR_1_0_2_0",
+      "triangles": 163,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_1_-1_0",
+      "triangles": 10,
+      "plane_error": 4.6566128730773926e-09
+    },
+    {
+      "name": "BR_1_1_0_0",
+      "triangles": 10434,
+      "plane_error": 4.0978193283081055e-06
+    },
+    {
+      "name": "BR_1_1_0_1",
+      "triangles": 7450,
+      "plane_error": 1.0728836059570312e-05
+    },
+    {
+      "name": "BR_1_1_1_0",
+      "triangles": 5527,
+      "plane_error": 6.794929504394531e-06
+    },
+    {
+      "name": "BR_1_1_2_0",
+      "triangles": 69,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_1_2_-1_0",
+      "triangles": 59,
+      "plane_error": 3.3527612686157227e-08
+    },
+    {
+      "name": "BR_1_2_0_0",
+      "triangles": 8650,
+      "plane_error": 2.205371856689453e-06
+    },
+    {
+      "name": "BR_1_2_1_0",
+      "triangles": 7526,
+      "plane_error": 3.4570693969726562e-06
+    },
+    {
+      "name": "BR_1_2_2_0",
+      "triangles": 284,
+      "plane_error": 5.566544132307172e-07
+    },
+    {
+      "name": "BR_1_3_0_0",
+      "triangles": 1160,
+      "plane_error": 5.364418029785156e-07
+    },
+    {
+      "name": "BR_1_3_1_0",
+      "triangles": 987,
+      "plane_error": 1.4901161193847656e-07
+    },
+    {
+      "name": "BR_1_3_2_0",
+      "triangles": 9,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_-1_-1_0",
+      "triangles": 59,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_2_-1_0_0",
+      "triangles": 10624,
+      "plane_error": 9.387731552124023e-07
+    },
+    {
+      "name": "BR_2_-1_1_0",
+      "triangles": 9377,
+      "plane_error": 5.4836273193359375e-06
+    },
+    {
+      "name": "BR_2_-1_2_0",
+      "triangles": 344,
+      "plane_error": 4.76837158203125e-07
+    },
+    {
+      "name": "BR_2_-2_0_0",
+      "triangles": 7764,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_2_-2_1_0",
+      "triangles": 6470,
+      "plane_error": 2.384185791015625e-07
+    },
+    {
+      "name": "BR_2_-2_2_0",
+      "triangles": 239,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_-3_-1_0",
+      "triangles": 223,
+      "plane_error": 9.685754776000977e-07
+    },
+    {
+      "name": "BR_2_-3_0_0",
+      "triangles": 5716,
+      "plane_error": 8.344650268554688e-06
+    },
+    {
+      "name": "BR_2_-3_1_0",
+      "triangles": 4974,
+      "plane_error": 2.384185791015625e-07
+    },
+    {
+      "name": "BR_2_-3_2_0",
+      "triangles": 51,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_-4_0_0",
+      "triangles": 2787,
+      "plane_error": 1.862645149230957e-09
+    },
+    {
+      "name": "BR_2_-4_1_0",
+      "triangles": 9,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_0_-1_0",
+      "triangles": 320,
+      "plane_error": 4.172325134277344e-07
+    },
+    {
+      "name": "BR_2_0_0_0",
+      "triangles": 10599,
+      "plane_error": 3.838577868009452e-06
+    },
+    {
+      "name": "BR_2_0_1_0",
+      "triangles": 8757,
+      "plane_error": 1.6614794731140137e-06
+    },
+    {
+      "name": "BR_2_0_2_0",
+      "triangles": 145,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_1_-1_0",
+      "triangles": 1067,
+      "plane_error": 2.9802322387695312e-06
+    },
+    {
+      "name": "BR_2_1_0_0",
+      "triangles": 11016,
+      "plane_error": 5.245208740234375e-06
+    },
+    {
+      "name": "BR_2_1_0_1",
+      "triangles": 6888,
+      "plane_error": 6.068443326512352e-06
+    },
+    {
+      "name": "BR_2_1_1_0",
+      "triangles": 7606,
+      "plane_error": 1.6614794731140137e-06
+    },
+    {
+      "name": "BR_2_1_2_0",
+      "triangles": 110,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_2_0_0",
+      "triangles": 7330,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_2_2_1_0",
+      "triangles": 4822,
+      "plane_error": 8.381903171539307e-08
+    },
+    {
+      "name": "BR_2_2_2_0",
+      "triangles": 161,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_2_3_0_0",
+      "triangles": 891,
+      "plane_error": 1.1175870895385742e-08
+    },
+    {
+      "name": "BR_3_-1_0_0",
+      "triangles": 4093,
+      "plane_error": 1.1026859283447266e-06
+    },
+    {
+      "name": "BR_3_-1_1_0",
+      "triangles": 3609,
+      "plane_error": 3.2186508178710938e-06
+    },
+    {
+      "name": "BR_3_-1_2_0",
+      "triangles": 478,
+      "plane_error": 1.5497207641601562e-06
+    },
+    {
+      "name": "BR_3_-2_0_0",
+      "triangles": 3690,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_3_-2_1_0",
+      "triangles": 2492,
+      "plane_error": 1.7401339391653892e-07
+    },
+    {
+      "name": "BR_3_-2_2_0",
+      "triangles": 6,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_3_-3_-1_0",
+      "triangles": 513,
+      "plane_error": 2.086162567138672e-06
+    },
+    {
+      "name": "BR_3_-3_0_0",
+      "triangles": 4464,
+      "plane_error": 7.510185241699219e-06
+    },
+    {
+      "name": "BR_3_-3_1_0",
+      "triangles": 2197,
+      "plane_error": 1.968257492990233e-06
+    },
+    {
+      "name": "BR_3_-3_2_0",
+      "triangles": 41,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_3_-4_-1_0",
+      "triangles": 100,
+      "plane_error": 3.2782554626464844e-07
+    },
+    {
+      "name": "BR_3_-4_0_0",
+      "triangles": 2038,
+      "plane_error": 2.7418136596679688e-06
+    },
+    {
+      "name": "BR_3_-4_1_0",
+      "triangles": 116,
+      "plane_error": 1.0144503903575242e-06
+    },
+    {
+      "name": "BR_3_0_-1_0",
+      "triangles": 79,
+      "plane_error": 2.086162567138672e-07
+    },
+    {
+      "name": "BR_3_0_0_0",
+      "triangles": 9261,
+      "plane_error": 1.4399265637621284e-06
+    },
+    {
+      "name": "BR_3_0_1_0",
+      "triangles": 2231,
+      "plane_error": 5.960464477539063e-08
+    },
+    {
+      "name": "BR_3_0_2_0",
+      "triangles": 52,
+      "plane_error": 1.021107891574502e-07
+    },
+    {
+      "name": "BR_3_1_0_0",
+      "triangles": 7009,
+      "plane_error": 1.64935045177117e-07
+    },
+    {
+      "name": "BR_3_1_1_0",
+      "triangles": 1551,
+      "plane_error": 8.381903171539307e-08
+    },
+    {
+      "name": "BR_3_2_0_0",
+      "triangles": 3932,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_3_2_1_0",
+      "triangles": 1621,
+      "plane_error": 2.9802322387695312e-08
+    },
+    {
+      "name": "BR_3_2_2_0",
+      "triangles": 11,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_3_3_0_0",
+      "triangles": 911,
+      "plane_error": 0
+    },
+    {
+      "name": "BR_3_3_1_0",
+      "triangles": 10,
+      "plane_error": 0
+    }
+  ],
+  "materials": [
+    {
+      "index": 0,
+      "color": [
+        0.37,
+        0.355,
+        0.29
+      ],
+      "names": [
+        "Worn sand vinyl.006"
+      ],
+      "category": "vinyl",
+      "repeat_studs": 16
+    },
+    {
+      "index": 1,
+      "color": [
+        0.48,
+        0.49,
+        0.45
+      ],
+      "names": [
+        "Courtyard / pale gray plaster"
+      ],
+      "category": "stone",
+      "repeat_studs": 32
+    },
+    {
+      "index": 2,
+      "color": [
+        0.66,
+        0.635,
+        0.53
+      ],
+      "names": [
+        "Warm chalk - painted gypsum.006"
+      ],
+      "category": "stone",
+      "repeat_studs": 32
+    },
+    {
+      "index": 3,
+      "color": [
+        0.73,
+        0.7,
+        0.6
+      ],
+      "names": [
+        "Yellowed office panels.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 4,
+      "color": [
+        0.3,
+        0.32,
+        0.29
+      ],
+      "names": [
+        "Putty aluminum.006"
+      ],
+      "category": "metal",
+      "repeat_studs": 32
+    },
+    {
+      "index": 5,
+      "color": [
+        0.43,
+        0.414,
+        0.34
+      ],
+      "names": [
+        "Replacement vinyl.006"
+      ],
+      "category": "vinyl",
+      "repeat_studs": 16
+    },
+    {
+      "index": 6,
+      "color": [
+        0.22,
+        0.38,
+        0.29
+      ],
+      "names": [
+        "Dispatch green.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 7,
+      "color": [
+        0.43,
+        0.42,
+        0.385
+      ],
+      "names": [
+        "Courtyard / weathered limestone"
+      ],
+      "category": "stone",
+      "repeat_studs": 32
+    },
+    {
+      "index": 8,
+      "color": [
+        0.59,
+        0.36,
+        0.09
+      ],
+      "names": [
+        "Records ochre.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 9,
+      "color": [
+        0.055,
+        0.067,
+        0.064
+      ],
+      "names": [
+        "Charcoal hardware.006"
+      ],
+      "category": "metal",
+      "repeat_studs": 32
+    },
+    {
+      "index": 10,
+      "color": [
+        0.61,
+        0.6,
+        0.53
+      ],
+      "names": [
+        "Acoustic ceiling.006"
+      ],
+      "category": "ceiling",
+      "repeat_studs": 16
+    },
+    {
+      "index": 11,
+      "color": [
+        0.42,
+        0.43,
+        0.42
+      ],
+      "names": [
+        "Courtyard / oppressive concrete ceiling"
+      ],
+      "category": "stone",
+      "repeat_studs": 32
+    },
+    {
+      "index": 12,
+      "color": [
+        0.17,
+        0.29,
+        0.35
+      ],
+      "names": [
+        "Courtyard / occupied cool window"
+      ],
+      "category": "glass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 13,
+      "color": [
+        0.92,
+        1.0,
+        0.72
+      ],
+      "names": [
+        "Fluorescent warm white.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 14,
+      "color": [
+        0.22,
+        0.83,
+        0.68
+      ],
+      "names": [
+        "Extraction indicator.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 15,
+      "color": [
+        0.88,
+        0.87,
+        0.75
+      ],
+      "names": [
+        "Sign lettering.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 16,
+      "color": [
+        0.16,
+        0.33,
+        0.38
+      ],
+      "names": [
+        "Services desaturated blue.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 17,
+      "color": [
+        0.42,
+        0.2,
+        0.16
+      ],
+      "names": [
+        "Accounts oxblood.006"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 18,
+      "color": [
+        0.015,
+        0.018,
+        0.015
+      ],
+      "names": [
+        "Courtyard / blackened window frame"
+      ],
+      "category": "glass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 19,
+      "color": [
+        0.5,
+        0.34,
+        0.12
+      ],
+      "names": [
+        "Courtyard / occupied warm window"
+      ],
+      "category": "glass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 20,
+      "color": [
+        0.012,
+        0.027,
+        0.02
+      ],
+      "names": [
+        "Courtyard / dark green glass"
+      ],
+      "category": "glass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 21,
+      "color": [
+        0.035,
+        0.05,
+        0.039
+      ],
+      "names": [
+        "Courtyard / dim curtains"
+      ],
+      "category": "fabric",
+      "repeat_studs": 16
+    },
+    {
+      "index": 22,
+      "color": [
+        0.06,
+        0.105,
+        0.022
+      ],
+      "names": [
+        "Courtyard / neglected grass"
+      ],
+      "category": "grass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 23,
+      "color": [
+        0.075,
+        0.125,
+        0.027
+      ],
+      "names": [
+        "Courtyard / faded grass"
+      ],
+      "category": "grass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 24,
+      "color": [
+        0.29,
+        0.255,
+        0.21
+      ],
+      "names": [
+        "Courtyard / circular warm paving"
+      ],
+      "category": "stone",
+      "repeat_studs": 32
+    },
+    {
+      "index": 25,
+      "color": [
+        0.56,
+        0.465,
+        0.245
+      ],
+      "names": [
+        "Annex / nicotine wallpaper"
+      ],
+      "category": "wallpaper",
+      "repeat_studs": 8
+    },
+    {
+      "index": 26,
+      "color": [
+        0.29,
+        0.265,
+        0.15
+      ],
+      "names": [
+        "Annex / damp beige carpet"
+      ],
+      "category": "carpet",
+      "repeat_studs": 16
+    },
+    {
+      "index": 27,
+      "color": [
+        0.62,
+        0.54,
+        0.33
+      ],
+      "names": [
+        "Annex / faded wallpaper"
+      ],
+      "category": "wallpaper",
+      "repeat_studs": 8
+    },
+    {
+      "index": 28,
+      "color": [
+        0.51,
+        0.485,
+        0.36
+      ],
+      "names": [
+        "Annex / acoustic fiber"
+      ],
+      "category": "ceiling",
+      "repeat_studs": 16
+    },
+    {
+      "index": 29,
+      "color": [
+        0.032,
+        0.035,
+        0.03
+      ],
+      "names": [
+        "Annex / black iron"
+      ],
+      "category": "metal",
+      "repeat_studs": 32
+    },
+    {
+      "index": 30,
+      "color": [
+        0.18,
+        0.105,
+        0.052
+      ],
+      "names": [
+        "Annex / brown dado"
+      ],
+      "category": "wood",
+      "repeat_studs": 16
+    },
+    {
+      "index": 31,
+      "color": [
+        0.205,
+        0.092,
+        0.033
+      ],
+      "names": [
+        "Annex / dark walnut"
+      ],
+      "category": "wood",
+      "repeat_studs": 16
+    },
+    {
+      "index": 32,
+      "color": [
+        0.34,
+        0.175,
+        0.061
+      ],
+      "names": [
+        "Annex / aged oak"
+      ],
+      "category": "wood",
+      "repeat_studs": 16
+    },
+    {
+      "index": 33,
+      "color": [
+        0.42,
+        0.345,
+        0.2
+      ],
+      "names": [
+        "Annex / faded upholstery"
+      ],
+      "category": "fabric",
+      "repeat_studs": 16
+    },
+    {
+      "index": 34,
+      "color": [
+        0.59,
+        0.535,
+        0.37
+      ],
+      "names": [
+        "Annex / aged paper"
+      ],
+      "category": "paper",
+      "repeat_studs": 32
+    },
+    {
+      "index": 35,
+      "color": [
+        0.73,
+        0.67,
+        0.48
+      ],
+      "names": [
+        "Annex / linen lampshade"
+      ],
+      "category": "fabric",
+      "repeat_studs": 16
+    },
+    {
+      "index": 36,
+      "color": [
+        0.34,
+        0.24,
+        0.12
+      ],
+      "names": [
+        "Annex / ordinary wooden doors"
+      ],
+      "category": "wood",
+      "repeat_studs": 16
+    },
+    {
+      "index": 37,
+      "color": [
+        0.43,
+        0.32,
+        0.1
+      ],
+      "names": [
+        "Annex / brass handles"
+      ],
+      "category": "metal",
+      "repeat_studs": 32
+    },
+    {
+      "index": 38,
+      "color": [
+        0.36,
+        0.24,
+        0.11
+      ],
+      "names": [
+        "Annex / cardboard"
+      ],
+      "category": "paper",
+      "repeat_studs": 32
+    },
+    {
+      "index": 39,
+      "color": [
+        0.5,
+        0.38,
+        0.17
+      ],
+      "names": [
+        "Annex / packing tape"
+      ],
+      "category": "paper",
+      "repeat_studs": 32
+    },
+    {
+      "index": 40,
+      "color": [
+        0.275,
+        0.3,
+        0.25
+      ],
+      "names": [
+        "Annex / cubicle cloth"
+      ],
+      "category": "fabric",
+      "repeat_studs": 16
+    },
+    {
+      "index": 41,
+      "color": [
+        0.02,
+        0.04,
+        0.035
+      ],
+      "names": [
+        "Annex / dead monitor"
+      ],
+      "category": "glass",
+      "repeat_studs": 32
+    },
+    {
+      "index": 42,
+      "color": [
+        0.37,
+        0.045,
+        0.02
+      ],
+      "names": [
+        "Annex / misplaced traffic sign"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 43,
+      "color": [
+        0.79,
+        0.77,
+        0.61
+      ],
+      "names": [
+        "Annex / off white lettering"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    },
+    {
+      "index": 44,
+      "color": [
+        0.88,
+        0.94,
+        0.69
+      ],
+      "names": [
+        "Annex / fluorescent diffuser"
+      ],
+      "category": "paint",
+      "repeat_studs": 32
+    }
+  ],
+  "fbx_bytes": 15590604,
+  "maps": {
+    "Color": {
+      "path": "C:\\Users\\Aidan\\Desktop\\Cache Out\\assets\\Backrooms_Textured\\Backrooms_Color.png",
+      "bytes": 4235723
+    },
+    "Normal": {
+      "path": "C:\\Users\\Aidan\\Desktop\\Cache Out\\assets\\Backrooms_Textured\\Backrooms_Normal.png",
+      "bytes": 1865522
+    },
+    "Roughness": {
+      "path": "C:\\Users\\Aidan\\Desktop\\Cache Out\\assets\\Backrooms_Textured\\Backrooms_Roughness.png",
+      "bytes": 218305
+    },
+    "Metalness": {
+      "path": "C:\\Users\\Aidan\\Desktop\\Cache Out\\assets\\Backrooms_Textured\\Backrooms_Metalness.png",
+      "bytes": 1701
+    }
+  }
+}

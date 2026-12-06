@@ -1,0 +1,286 @@
+{
+  "checks": 35,
+  "failures": [],
+  "rays": [
+    {
+      "point": [
+        290,
+        240
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        290,
+        250
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        290,
+        260
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        290,
+        270
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        290,
+        280
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        300,
+        240
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        300,
+        250
+      ],
+      "hit": "Annex recessed fluorescent frame.358",
+      "z": 14.79
+    },
+    {
+      "point": [
+        300,
+        260
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        300,
+        270
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        300,
+        280
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        310,
+        240
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        310,
+        250
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        310,
+        260
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        310,
+        270
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        310,
+        280
+      ],
+      "hit": "Annex L00 ceiling 113",
+      "z": 15.05
+    },
+    {
+      "point": [
+        320,
+        240
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        320,
+        250
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        320,
+        260
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        320,
+        270
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        320,
+        280
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        330,
+        240
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        330,
+        250
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        330,
+        260
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        330,
+        270
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        330,
+        280
+      ],
+      "hit": "Annex L00 ceiling 56",
+      "z": 15.05
+    },
+    {
+      "point": [
+        340,
+        240
+      ],
+      "hit": "Annex L00 ceiling 50",
+      "z": 15.05
+    },
+    {
+      "point": [
+        340,
+        250
+      ],
+      "hit": "Annex L00 ceiling 50",
+      "z": 15.05
+    },
+    {
+      "point": [
+        340,
+        260
+      ],
+      "hit": "Annex L00 ceiling 50",
+      "z": 15.05
+    },
+    {
+      "point": [
+        340,
+        270
+      ],
+      "hit": "Annex L00 ceiling 50",
+      "z": 15.05
+    },
+    {
+      "point": [
+        340,
+        280
+      ],
+      "hit": "Annex L00 ceiling 50",
+      "z": 15.05
+    },
+    {
+      "point": [
+        350,
+        240
+      ],
+      "hit": "Annex L00 ceiling 111",
+      "z": 15.05
+    },
+    {
+      "point": [
+        350,
+        250
+      ],
+      "hit": "Annex recessed fluorescent frame.391",
+      "z": 14.79
+    },
+    {
+      "point": [
+        350,
+        260
+      ],
+      "hit": "Annex L00 ceiling 111",
+      "z": 15.05
+    },
+    {
+      "point": [
+        350,
+        270
+      ],
+      "hit": "Annex L00 ceiling 111",
+      "z": 15.05
+    },
+    {
+      "point": [
+        350,
+        280
+      ],
+      "hit": "Annex L00 ceiling 111",
+      "z": 15.05
+    }
+  ]
+}

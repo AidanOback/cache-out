@@ -1,0 +1,183 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "All mesh names preserved",
+      "passed": true,
+      "detail": "79 source / 79 imported"
+    },
+    {
+      "check": "Fewer than 180 upload meshes",
+      "passed": true,
+      "detail": "79"
+    },
+    {
+      "check": "Exactly four spawn markers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "One material per upload mesh",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SPAWN_E_01 preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SPAWN_E_01 transform preserved",
+      "passed": true,
+      "detail": "position delta 1.528856233776226e-05, dimensions delta 0.0"
+    },
+    {
+      "check": "SPAWN_N_01 preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SPAWN_N_01 transform preserved",
+      "passed": true,
+      "detail": "position delta 1.528856233776226e-05, dimensions delta 0.0"
+    },
+    {
+      "check": "SPAWN_W_01 preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SPAWN_W_01 transform preserved",
+      "passed": true,
+      "detail": "position delta 1.528856233776226e-05, dimensions delta 0.0"
+    },
+    {
+      "check": "SPAWN_S_01 preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SPAWN_S_01 transform preserved",
+      "passed": true,
+      "detail": "position delta 1.528856233776226e-05, dimensions delta 0.0"
+    },
+    {
+      "check": "EXTRACTION_Trigger preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "EXTRACTION_Trigger transform preserved",
+      "passed": true,
+      "detail": "position delta 3.814697265625e-06, dimensions delta 0.0"
+    },
+    {
+      "check": "OBJECTIVE_ExtractionItem preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "OBJECTIVE_ExtractionItem transform preserved",
+      "passed": true,
+      "detail": "position delta 0.0, dimensions delta 0.0"
+    },
+    {
+      "check": "SCALE_20_STUDS preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SCALE_20_STUDS transform preserved",
+      "passed": true,
+      "detail": "position delta 0.0, dimensions delta 0.0"
+    },
+    {
+      "check": "VOLCANO_HollowRockShell preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "VOLCANO_HollowRockShell transform preserved",
+      "passed": true,
+      "detail": "position delta 0.0, dimensions delta 0.0"
+    },
+    {
+      "check": "CAVERN_LowerFloor preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "CAVERN_LowerFloor transform preserved",
+      "passed": true,
+      "detail": "position delta 1.9073486328125e-06, dimensions delta 0.0"
+    },
+    {
+      "check": "EXTRACTION_CentralPlatform preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "EXTRACTION_CentralPlatform transform preserved",
+      "passed": true,
+      "detail": "position delta 3.814697265625e-06, dimensions delta 0.0"
+    },
+    {
+      "check": "BOAT_A_Hull preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "BOAT_A_Hull transform preserved",
+      "passed": true,
+      "detail": "position delta 1.52587890625e-05, dimensions delta 0.0"
+    },
+    {
+      "check": "BOAT_B_Hull preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "BOAT_B_Hull transform preserved",
+      "passed": true,
+      "detail": "position delta 1.52587890625e-05, dimensions delta 0.0"
+    },
+    {
+      "check": "POMPEII_REVISION_3 preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "POMPEII_REVISION_3 transform preserved",
+      "passed": true,
+      "detail": "position delta 0.0, dimensions delta 0.0"
+    },
+    {
+      "check": "All imported meshes have UVs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All imported meshes have vertex colors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No mesh exceeds 10000 triangles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Embedded texture recovered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Triangle count preserved",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "fbx_bytes": 2394188,
+  "blend_bytes": 1100309,
+  "mesh_count": 79
+}

@@ -3,6 +3,18 @@
   "tree": {
     "$className": "DataModel",
 
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 64,
+        "StreamingTargetRadius": 192,
+        "ModelStreamingBehavior": "Improved",
+        "StreamingIntegrityMode": "PauseOutsideLoadedArea"
+      }
+    },
+
     "ReplicatedStorage": {
       "Shared": {
         "$path": "src/shared"
@@ -15,7 +27,21 @@
       }
     },
 
+    "ServerStorage": {
+      "CacheOutLobby2Template": {
+        "$path": "assets/CacheOut_Lobby2.rbxmx"
+      }
+    },
+
     "StarterPlayer": {
+      "$properties": {
+        "EnableMouseLockOption": false,
+        "CameraMinZoomDistance": 12,
+        "CameraMaxZoomDistance": 12
+      },
+      "StarterCharacterScripts": {
+        "$path": "src/character"
+      },
       "StarterPlayerScripts": {
         "Client": {
           "$path": "src/client"

@@ -1,0 +1,300 @@
+{
+  "file": "C:\\Users\\Aidan\\Desktop\\Cache Out\\assets\\Backrooms.blend",
+  "collections": [
+    {
+      "collection": "01 Ground structure",
+      "objects": 104,
+      "vertices": 3620,
+      "triangles": 2066
+    },
+    {
+      "collection": "02 Panelwork",
+      "objects": 704,
+      "vertices": 28744,
+      "triangles": 16164
+    },
+    {
+      "collection": "03 Tactical cover",
+      "objects": 3,
+      "vertices": 24,
+      "triangles": 36
+    },
+    {
+      "collection": "04 Upper extraction",
+      "objects": 85,
+      "vertices": 1016,
+      "triangles": 1084
+    },
+    {
+      "collection": "05 Ceiling - toggle for cutaway",
+      "objects": 44,
+      "vertices": 464,
+      "triangles": 528
+    },
+    {
+      "collection": "06 Fluorescents",
+      "objects": 117,
+      "vertices": 936,
+      "triangles": 1404
+    },
+    {
+      "collection": "07 Office details",
+      "objects": 78,
+      "vertices": 1648,
+      "triangles": 936
+    },
+    {
+      "collection": "08 Wayfinding",
+      "objects": 13,
+      "vertices": 180,
+      "triangles": 170
+    },
+    {
+      "collection": "09 Gameplay markers",
+      "objects": 0,
+      "vertices": 0,
+      "triangles": 0
+    },
+    {
+      "collection": "10 Cameras",
+      "objects": 0,
+      "vertices": 0,
+      "triangles": 0
+    },
+    {
+      "collection": "11 Courtyard facades",
+      "objects": 1149,
+      "vertices": 10536,
+      "triangles": 13988
+    },
+    {
+      "collection": "12 Courtyard ground",
+      "objects": 57,
+      "vertices": 1761,
+      "triangles": 1152
+    },
+    {
+      "collection": "13 Courtyard light",
+      "objects": 0,
+      "vertices": 0,
+      "triangles": 0
+    },
+    {
+      "collection": "20 Annex ground structure",
+      "objects": 551,
+      "vertices": 16592,
+      "triangles": 10208
+    },
+    {
+      "collection": "21 Annex upper structure",
+      "objects": 339,
+      "vertices": 12568,
+      "triangles": 6908
+    },
+    {
+      "collection": "22 Annex ground ceilings",
+      "objects": 123,
+      "vertices": 30680,
+      "triangles": 16172
+    },
+    {
+      "collection": "23 Annex upper ceilings",
+      "objects": 99,
+      "vertices": 21300,
+      "triangles": 11362
+    },
+    {
+      "collection": "24 Annex ground furniture",
+      "objects": 440,
+      "vertices": 140140,
+      "triangles": 101318
+    },
+    {
+      "collection": "25 Annex upper furniture",
+      "objects": 298,
+      "vertices": 104688,
+      "triangles": 71160
+    },
+    {
+      "collection": "26 Annex fixtures",
+      "objects": 1232,
+      "vertices": 9856,
+      "triangles": 14784
+    },
+    {
+      "collection": "27 Annex signs",
+      "objects": 2,
+      "vertices": 24,
+      "triangles": 40
+    },
+    {
+      "collection": "28 Annex ground trim",
+      "objects": 1,
+      "vertices": 66852,
+      "triangles": 33426
+    },
+    {
+      "collection": "29 Annex upper trim",
+      "objects": 1,
+      "vertices": 53836,
+      "triangles": 26918
+    }
+  ],
+  "roles": {
+    "Walkable": 239,
+    "Solid": 728,
+    "Visual": 3601,
+    "none": 6,
+    "Stair": 128,
+    "Furniture": 738
+  },
+  "prop_types": {
+    "door": 92,
+    "armchair": 44,
+    "wardrobe": 81,
+    "desk": 44,
+    "lamp": 47,
+    "table": 45,
+    "sofa": 57,
+    "cabinet": 90,
+    "shelf": 86,
+    "chair": 104,
+    "box": 1,
+    "crate": 36,
+    "cubicle": 11
+  },
+  "examples": [
+    {
+      "name": "L00 floor slab 0",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 1",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 2",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 3",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 4",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 5",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 6",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 7",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 8",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 9",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 10",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    },
+    {
+      "name": "L00 floor slab 11",
+      "type": "MESH",
+      "props": {
+        "CollisionRole": "Walkable",
+        "RobloxStudsPerUnit": 1
+      },
+      "materials": [
+        "Worn sand vinyl.006"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "near_coplanar_pairs": 0,
+  "sampled_faces": 50127,
+  "proximity_studs": 0.018,
+  "pairs": [],
+  "scope": "Sampled face centers across different source objects; this does not prove every possible camera angle is artifact-free."
+}

@@ -1,0 +1,13 @@
+{
+  "shared_mesh_faces_resolved": 5193,
+  "shared_meshes_cleaned": 13,
+  "scene_faces_resolved": 11362,
+  "scene_meshes_cleaned": 1328,
+  "ceiling_area_before": 414528.0,
+  "ceiling_area_after": 414351.0,
+  "seconds": 10.75,
+  "method": "Closed components oriented outward; coincident polygon coverage subtracted; ceiling grid rebuilt with no overlap at crossings; noncoplanar phasing retained.",
+  "ceiling_grid_faces_replaced": 37410,
+  "nonoverlapping_grid_quads": 12421,
+  "verification": "See tools/backrooms-surface-audit.json for the final measured overlap count."
+}

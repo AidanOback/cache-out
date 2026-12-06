@@ -1,0 +1,6 @@
+{
+  "tool": "built-in image_gen",
+  "wallpaper_source": "Wallpaper_source.png",
+  "prompt": "Create a production-ready seamless tileable game texture, 1024x1024 square, photorealistic-natural material scan, diffuse/albedo only. Backrooms wallpaper: faded mustard yellow and muted ochre 1980s office wallpaper, a small regular repeating diamond and double-stem floral geometric motif, very subtle tone-on-tone pattern, fine paper grain, softly mottled age discoloration. Entire image is one flat front-facing wallpaper swatch filling all edges. Pattern must repeat continuously across both horizontal and vertical edges, evenly spaced and consistently scaled. Low contrast, no baked lighting, no shadows, no perspective, no borders, no text, no objects, no large stains, no holes, no glossy highlights. The pattern is readable close up but unobtrusive across a large room. This is an actual material texture for a Roblox Backrooms extraction map, not a room render. Save the generated file for use in the project.",
+  "remaining_materials": "Procedural Blender shader materials baked by tools/texture_backrooms.py"
+}

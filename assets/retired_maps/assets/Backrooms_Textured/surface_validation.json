@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": 1120932,
+  "max_original_to_textured_distance": 0.0009994797874242067,
+  "max_textured_to_original_distance": 0.0009999765316024423,
+  "visual_chunks": 210,
+  "triangles": 712382,
+  "double_precision_fallbacks": 56467,
+  "failures": []
+}

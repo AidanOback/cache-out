@@ -1,0 +1,16 @@
+{
+  "source_meshes": 5440,
+  "source_triangles": 407328,
+  "visual_chunks": 210,
+  "collision_mesh_templates": 5,
+  "fbx_meshes": 215,
+  "visual_triangles": 407328,
+  "max_chunk_triangles": 9000,
+  "native_box_colliders": 10960,
+  "convex_mesh_colliders": 1364,
+  "enclosed_colliders_removed": 2,
+  "source_fbx_bytes": 17770172,
+  "optimized_fbx_bytes": 8775068,
+  "palette_colors": 45,
+  "palette_resolution": 112
+}

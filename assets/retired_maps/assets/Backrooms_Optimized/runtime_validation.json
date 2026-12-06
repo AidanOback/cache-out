@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": 667,
+  "route_clearance_checks": 426,
+  "tread_support_checks": 192,
+  "ceiling_checks": 35,
+  "surface_samples": 60552,
+  "max_surface_error_studs": 7.864199877963372e-06,
+  "failures": []
+}

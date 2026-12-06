@@ -1,0 +1,3 @@
+-- This script is empty on purpose. Roblox normally gives every character a script called
+-- "Health" that slowly heals them. This empty one takes its place, so the only healing in
+-- the game is the healing our own server code (HealthService) decides to give.
