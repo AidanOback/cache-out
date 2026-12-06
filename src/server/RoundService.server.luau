@@ -628,14 +628,14 @@ end)
 task.spawn(function()
 	while true do
 		task.wait(RoundConfig.RadarPulseInterval)
+		if not next(activePlayers) then continue end
+		local botPositions = Bots.RadarPositions()
 		for viewer in activePlayers do
-			local positions = {}
+			local positions = table.clone(botPositions)
 			for carrier in activePlayers do
 				local root = carrier ~= viewer and InventoryStore.HasExtractionItem(carrier) and carrier.Character and carrier.Character:FindFirstChild("HumanoidRootPart")
 				if root then table.insert(positions, root.Position) end
 			end
-			local botCarrier = Bots.Carrier()
-			if botCarrier and botCarrier.Root.Parent then table.insert(positions, botCarrier.Root.Position) end
 			roundEvent:FireClient(viewer, "RadarPulse", positions)
 		end
 	end

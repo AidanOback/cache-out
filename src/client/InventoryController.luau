@@ -954,12 +954,6 @@ function InventoryController:_connectInputs()
 
 	GuiService.MenuOpened:Connect(function()
 		self:SetOpen(false)
-		self._cameraController:SetEnabled(false)
-	end)
-	GuiService.MenuClosed:Connect(function()
-		if not self._isOpen then
-			self._cameraController:SetEnabled(true)
-		end
 	end)
 end
 

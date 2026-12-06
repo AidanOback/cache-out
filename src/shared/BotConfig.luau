@@ -23,10 +23,8 @@ local Config = {
 	-- How long a dead bot's body stays before it is cleaned up.
 	BodyRemoveSeconds = 4,
 
-	-- Teamwork. Bots do not shoot each other. The one exception is the Golden Cache:
-	-- a bot carrying it is hunted by everyone, and it shoots back.
-	-- Set this to true to make bots fight each other all the time.
-	BotsFightEachOther = false,
+	-- Bots are rival raiders. Switch this off to limit bot fights to battles over the carrier.
+	BotsFightEachOther = true,
 
 	-- Each bot in a raid gets a different plan, so they do not all do the same thing.
 	--   Rusher: goes for the Golden Cache almost straight away.

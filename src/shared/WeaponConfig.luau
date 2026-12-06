@@ -27,7 +27,7 @@ local WeaponConfig = {
 	GlobalRecoilMultiplier = 4,
 	-- The guns. Rpm is shots per minute. Damage falls off between FalloffStart and Range.
 	Weapons = {
-		Pistol = { DisplayName = "Glock 17", AmmoType = "Light", MagazineSize = 12, Damage = 13, Rpm = 240, Range = 110, FalloffStart = 30, MinimumDamageScale = 0.5, Recoil = 0.65, Automatic = false, Color = Color3.fromRGB(55, 60, 68), GroundSize = Vector3.new(1.5, 0.8, 0.35) },
+		Pistol = { DisplayName = "Glock 17", AmmoType = "Light", MagazineSize = 12, Damage = 16, Rpm = 240, Range = 110, FalloffStart = 30, MinimumDamageScale = 0.5, Recoil = 0.65, Automatic = false, Color = Color3.fromRGB(55, 60, 68), GroundSize = Vector3.new(1.5, 0.8, 0.35) },
 		ReliableSMG = { DisplayName = "MP5", AmmoType = "Light", MagazineSize = 36, Damage = 10, Rpm = 600, Range = 145, FalloffStart = 60, MinimumDamageScale = 0.72, Recoil = 0.72, Automatic = true, Color = Color3.fromRGB(60, 95, 110), GroundSize = Vector3.new(2.1, 0.8, 0.4) },
 		CloseSMG = { DisplayName = "Uzi", AmmoType = "Light", MagazineSize = 24, Damage = 13, Rpm = 720, Range = 70, FalloffStart = 18, MinimumDamageScale = 0.32, Recoil = 1.45, Automatic = true, Color = Color3.fromRGB(120, 65, 55), GroundSize = Vector3.new(1.9, 0.85, 0.45) },
 		BalancedAR = { DisplayName = "M4A1", AmmoType = "Medium", MagazineSize = 30, Damage = 12, Rpm = 450, Range = 180, FalloffStart = 70, MinimumDamageScale = 0.6, Recoil = 1, Automatic = true, Color = Color3.fromRGB(70, 85, 65), GroundSize = Vector3.new(2.8, 0.8, 0.45) },

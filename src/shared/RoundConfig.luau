@@ -32,7 +32,7 @@ return {
 	},
 	-- The vote on sniper rifles, held alongside the map vote. If more players vote to ban them
 	-- than to allow them, the guns in Weapons do not appear in that raid: a player who chose one
-	-- starts with LoadoutReplacement instead, and chests hold ChestReplacement instead.
+	-- starts with LoadoutReplacement instead. Random chest rolls skip banned weapons.
 	SniperVote = { Weapons = { "Sniper" }, LoadoutReplacement = "Pistol", ChestReplacement = "Deagle" },
 	-- How long a player must hold the interact key to capture the Golden Cache.
 	GoldenHoldDuration = 5,
@@ -40,7 +40,7 @@ return {
 	ExfilDuration = 20,
 	-- How high above the zone a carrier can be and still count as inside it, so jumping does not reset progress.
 	ExfilJumpTolerance = 18,
-	-- How often everyone's position is shown on the radar once the cache is taken.
+	-- How often the minimap sweeps for deployed bots and the player carrying the cache.
 	RadarPulseInterval = 5,
 	-- How many studs of the map the minimap shows from side to side.
 	MapWorldSize = 90,

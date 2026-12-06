@@ -8,7 +8,6 @@ local RunService = game:GetService("RunService")
 local Workspace = game:GetService("Workspace")
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
-local GuiService = game:GetService("GuiService")
 
 local WeaponConfig = require(ReplicatedStorage.Shared.WeaponConfig)
 local Attachments = require(ReplicatedStorage.Shared.WeaponAttachments)
@@ -22,6 +21,8 @@ local IronSightController = require(script.Parent.IronSightController)
 local SensorController = require(script.Parent.SensorController)
 local CombatFeedback = require(script.Parent.CombatFeedback)
 local TracerController = require(script.Parent.TracerController)
+local Audio = require(script.Parent.GameAudio)
+local Menu = require(script.Parent.MenuState)
 local Inspect = require(script.Parent.ItemInspect)
 local VIEW_MODEL_BLEND_SPEED = 20
 
@@ -47,6 +48,7 @@ function WeaponController.new(inputController, cameraController, inventoryContro
 	self._medkitEndsAt = 0
 	self._aimBlend = 0
 	self._viewModelOffset = VisualConfig.ViewOffset
+	Audio.Start()
 	self:_createHud()
 	self:_connect()
 	self:_updateEquipment()
@@ -96,9 +98,14 @@ function WeaponController:_buildViewModel(weaponId)
 	model.Parent = Workspace.CurrentCamera
 	self._viewModel = model
 	self._aimOffset = IronSightController.AimOffset(model, weaponId)
-	self._viewParts = {}
+	self._viewParts, self._magazineParts = {}, {}
+	self._viewTransparency = nil
+	self._magazineMoved = false
 	for _, part in model:GetChildren() do
-		if part:IsA("BasePart") then self._viewParts[part] = part.CFrame end
+		if part:IsA("BasePart") then
+			table.insert(self._viewParts, part)
+			if part.Name:find("Magazine") then self._magazineParts[part] = part.CFrame end
+		end
 	end
 	self._viewModelOffset = weaponId == "Fist" and (self._leftHanded and VisualConfig.LeftUnarmedViewOffset or VisualConfig.UnarmedViewOffset)
 		or self._leftHanded and VisualConfig.LeftViewOffset or VisualConfig.ViewOffset
@@ -116,7 +123,9 @@ function WeaponController:_updateEquipment(state)
 			self._equipmentRevision = state.EquipRevision
 		end
 		self._medkitEndsAt = state.MedkitEndsAt or 0
-		self._reloadEndsAt = state.ReloadEndsAt or 0
+		local reloadEndsAt = state.ReloadEndsAt or 0
+		if reloadEndsAt > 0 and self._reloadEndsAt ~= reloadEndsAt then Audio.Cue("Reload") end
+		self._reloadEndsAt = reloadEndsAt
 		self._reloadStartedAt = state.ReloadStartedAt or 0
 		if self._reloadEndsAt > 0 then self:_setAiming(false) end
 	end
@@ -134,7 +143,6 @@ function WeaponController:_updateEquipment(state)
 		self._knifeSwingAt = -math.huge
 	end
 	if weapon then
-		local ammo = state and state.Ammo or {}
 		-- A fitted attachment is named next to the round count.
 		local fitted = Attachments.Get(item.Attachment)
 		self._ammoText = string.format("%d / ∞%s\n%s AMMO", item.LoadedAmmo, fitted and "   [" .. fitted.ShortName .. "]" or "", weapon.AmmoType:upper())
@@ -161,7 +169,7 @@ end
 
 -- Tries to fire one shot: checks it is allowed, tells the server, and plays the recoil and effects.
 function WeaponController:_tryFire()
-	if not self._weaponRequest or self._inventoryController:IsOpen() or self._reloadEndsAt > 0 or self._medkitEndsAt > 0 then return end
+	if not self._weaponRequest or Menu.IsOpen() or self._inventoryController:IsOpen() or self._reloadEndsAt > 0 or self._medkitEndsAt > 0 then return end
 	local item = self._inventoryController:GetEquippedItem()
 	local weapon = item and Attachments.Apply(item.Id, item.Attachment)
 	local now = os.clock()
@@ -187,6 +195,7 @@ function WeaponController:_tryFire()
 	if not challengeShot and now < self._nextShotAt then return end
 	local aimCFrame = self._cameraController:GetAimCFrame()
 	self._weaponRequest:FireServer("Fire", aimCFrame.Position, aimCFrame.LookVector)
+	Audio.Shot(item.Id)
 	if not challengeShot then
 		self._nextShotAt = now + 60 / weapon.Rpm
 		self._shotIndex = RecoilProfile.NextIndex(self._shotIndex, self._lastShotAt, now, weapon)
@@ -206,7 +215,9 @@ function WeaponController:_connect()
 		self._sensor:SetActive(false)
 		self:_setAiming(false)
 	end
-	GuiService.MenuOpened:Connect(stopAiming)
+	Menu.Changed.Event:Connect(function()
+		if Menu.IsOpen() then stopAiming() end
+	end)
 	UserInputService.WindowFocusReleased:Connect(stopAiming)
 	Players.LocalPlayer.CharacterRemoving:Connect(stopAiming)
 	self._inputController.ActionBegan:Connect(function(action)
@@ -218,7 +229,7 @@ function WeaponController:_connect()
 			and body.FloorMaterial == Enum.Material.Air and self._weaponRequest then
 			self._weaponRequest:FireServer("Ability", "DoubleJump")
 		end
-		if self._inventoryController:IsOpen() then return end
+		if Menu.IsOpen() or self._inventoryController:IsOpen() then return end
 		if action == "Inspect" and body and body.Health > 0 and self._reloadEndsAt == 0 and self._medkitEndsAt == 0 then
 			self._fireHeld = false; self:_setAiming(false); self._inspectAt = os.clock(); return
 		end
@@ -242,15 +253,24 @@ function WeaponController:_connect()
 	end)
 	self._inventoryController.StateChanged:Connect(function(state) self:_updateEquipment(state) end)
 	if self._weaponRequest then
-		self._weaponRequest.OnClientEvent:Connect(function(action, value)
+		self._weaponRequest.OnClientEvent:Connect(function(action, value, weaponId)
 			if action == "Shots" then
+				local first = value[1]
+				if first and (first.IsBot or first.ShooterId ~= Players.LocalPlayer.UserId) then Audio.Shot(weaponId, first.Origin) end
 				for _, shot in value do
 					self._tracers:Draw(shot, self._viewModel, self._isAiming, self._leftHanded)
 				end
 			end
 			if action == "State" then self._inventoryController:ApplyState(value)
 			elseif action == "Challenge" then self._challengeUntil = value or 0 end
-			if action == "Hit" then self._feedback:Hit(value) end
+			if action == "Hit" then
+				self._feedback:Hit(value)
+				local now = os.clock()
+				if value.Killed or now >= (self._nextHitCueAt or 0) then
+					Audio.Cue(value.Killed and "Elimination" or "Hit", value.Headshot and 1.16 or 1)
+					self._nextHitCueAt = now + 0.075
+				end
+			end
 			if action == "SensorPulse" then self._sensor:Receive(value) end
 			if action == "AbilityGranted" and value.Character == Players.LocalPlayer.Character then
 				self._inputController:ApplyAbilityMotion(value.Velocity, value.Duration, value.ExitVelocity)
@@ -274,21 +294,28 @@ function WeaponController:_connect()
 		if not humanoid or humanoid.Health <= 0 then
 			if self._isAiming or self._fireHeld or self._sensorHeld then stopAiming() end
 		end
-		if self._inventoryController:IsOpen() then stopAiming() end
-		if Players.LocalPlayer:GetAttribute("RaidStartLocked") == true then stopAiming() end
+		if (self._isAiming or self._fireHeld or self._sensorHeld)
+			and (self._inventoryController:IsOpen() or Players.LocalPlayer:GetAttribute("RaidStartLocked") == true) then stopAiming() end
         if Players.LocalPlayer:GetAttribute("InRound") ~= true and self._sensorHeld then stopAiming() end
 		local item = self._inventoryController:GetEquippedItem()
 		local weapon = item and Attachments.Apply(item.Id, item.Attachment)
 		if self._fireHeld and weapon and weapon.Automatic then self:_tryFire() end
-		if self._viewModel and Workspace.CurrentCamera then
-			self._viewModel.Parent = Workspace.CurrentCamera
+		local camera = Workspace.CurrentCamera
+		self._tracers:Update(deltaTime)
+		if camera then
+			self._scope:Update(camera, deltaTime)
+			self._sensor:Update(camera)
+		end
+		if self._viewModel and camera then
+			if self._viewModel.Parent ~= camera then self._viewModel.Parent = camera end
 			local visible = humanoid and humanoid.Health > 0 and self._cameraController:GetPerspective() == "FirstPerson"
 				and not self._inventoryController:IsOpen()
-			for _, part in self._viewModel:GetChildren() do
-				if part:IsA("BasePart") then
-					part.LocalTransparencyModifier = IronSightController.Transparency(visible, self._equippedId == "Sniper", self._aimBlend)
-				end
+			local transparency = IronSightController.Transparency(visible, self._equippedId == "Sniper", self._aimBlend)
+			if self._viewTransparency ~= transparency then
+				self._viewTransparency = transparency
+				for _, part in self._viewParts do part.LocalTransparencyModifier = transparency end
 			end
+			if not visible then return end
 			local movement = humanoid and humanoid.MoveDirection.Magnitude or 0
 			local bob = math.sin(os.clock() * 9) * VisualConfig.BobAmount * movement
 			local mouse = UserInputService:GetMouseDelta()
@@ -321,19 +348,14 @@ function WeaponController:_connect()
 			self._viewModelOffset = self._viewModelOffset:Lerp(targetOffset, blendAlpha)
 			local pose = IronSightController.Pose(self._viewModelOffset, self._aimOffset, self._aimBlend,
 				self._equippedId == "Sniper", side, kick)
-			local viewFrame = Workspace.CurrentCamera.CFrame * pose
+			local viewFrame = camera.CFrame * pose
 			self._viewModel:PivotTo(viewFrame)
-			for part, localFrame in self._viewParts do
-				if part.Name:find("Magazine") then
-					part.CFrame = viewFrame * localFrame * CFrame.new(0, -0.45 * reloadWave, 0)
-				end
+			if reloadWave ~= 0 or self._magazineMoved then
+				local magazineOffset = CFrame.new(0, -0.45 * reloadWave, 0)
+				for part, localFrame in self._magazineParts do part.CFrame = viewFrame * localFrame * magazineOffset end
+				self._magazineMoved = reloadWave ~= 0
 			end
 		end
-		self._tracers:Update(deltaTime)
-        if Workspace.CurrentCamera then
-            self._scope:Update(Workspace.CurrentCamera, deltaTime)
-            self._sensor:Update(Workspace.CurrentCamera)
-        end
 	end)
 end
 

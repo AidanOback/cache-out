@@ -176,7 +176,7 @@ function SettingsMenu:_createInterface()
 
 	local toggleSprintY = keybindBottom + 36
 	content.CanvasSize = UDim2.fromOffset(0, toggleSprintY + 110)
-	local cursorButton = createTextButton(content, "Free cursor: On", UDim2.fromOffset(360, 36), UDim2.fromOffset(20, toggleSprintY + 48))
+	local cursorButton = createTextButton(content, "Free cursor: Off", UDim2.fromOffset(360, 36), UDim2.fromOffset(20, toggleSprintY + 48))
 	cursorButton.Activated:Connect(function()
 		Menu.CursorEnabled = not Menu.CursorEnabled
 		if not Menu.CursorEnabled then Menu.Set("Cursor", false) end
@@ -537,12 +537,6 @@ function SettingsMenu:_connectInputs()
 
 	GuiService.MenuOpened:Connect(function()
 		self:SetOpen(false)
-		self._cameraController:SetEnabled(false)
-	end)
-	GuiService.MenuClosed:Connect(function()
-		if not self._isOpen then
-			self._cameraController:SetEnabled(true)
-		end
 	end)
 end
 

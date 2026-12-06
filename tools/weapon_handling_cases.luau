@@ -33,11 +33,35 @@ for _, fist in {false, true} do
         (fist and "Fist" or "Held item") .. " inspection mirrors the handedness setting")
     check(inspect.Pose(inspect.Duration, false, fist).Position.Magnitude == 0, "Inspection finishes at the normal held position")
 end
-for _, tier in {false, true} do
-    local pool = tier and modules.ChestConfig.HighTierGear or modules.ChestConfig.NormalGear
-    check(not table.find(pool, "Pistol"), "Chest loot excludes the spawn-only pistol")
-    for _ = 1, 25 do
-        local contents = modules.ChestService.RollContents(tier)
-        check(#contents == 1 and contents[1] ~= "Pistol", "Chest rolls contain one nonstarter item")
+do
+    local chests, rules = modules.ChestService, modules.RaidRules
+    local tuning, weapons = modules.ChestConfig, modules.WeaponConfig.Weapons
+    local wasAllowed = rules.SnipersAllowed()
+    for _, allowed in {true, false} do
+        rules.SetSnipersAllowed(allowed)
+        for _, gold in {false, true} do
+            local rolls, gunCounts, utilities = 4000, {}, 0
+            for _ = 1, rolls do
+                local contents = chests.RollContents(gold)
+                assert(#contents == 1, "A random chest roll should contain one item")
+                local id = contents[1]
+                if weapons[id] then
+                    gunCounts[id] = (gunCounts[id] or 0) + 1
+                else
+                    assert(table.find(gold and tuning.GoldUtilities or tuning.NormalUtilities, id))
+                    utilities += 1
+                end
+            end
+            local chance = gold and tuning.GoldUtilityChance or tuning.NormalUtilityChance
+            check(math.abs(utilities / rolls - chance) < 0.035, "Utility follows the configured chance for its chest tier")
+            local expectedPerGun = (rolls - utilities) / (allowed and 9 or 8)
+            for id in weapons do
+                local hits = gunCounts[id] or 0
+                check(rules.Banned(id) and hits == 0
+                    or not rules.Banned(id) and math.abs(hits - expectedPerGun) < expectedPerGun * 0.24,
+                    id .. " follows the same chest odds as every other eligible gun")
+            end
+        end
     end
+    rules.SetSnipersAllowed(wasAllowed)
 end

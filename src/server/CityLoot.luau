@@ -4,20 +4,29 @@ local Geometry = require(game:GetService("ReplicatedStorage").Shared.MapGeometry
 local Loot = {}
 local random = Random.new()
 
--- Returns one clear spot for a chest. `indoors` chooses a spot inside or outside.
-function Loot.Position(arena, occupied, indoors)
-	local floors = {}
+-- Finds the eligible floors once before placing a batch of chests.
+function Loot.CollectFloors(arena)
+	local floors = { Indoor = {}, Outdoor = {} }
 	for _, part in arena.Model:GetDescendants() do
 		if not part:IsA("BasePart") or not part.CanCollide or not part:GetAttribute("CityWalkable") then continue end
 		local name = part.Name:lower()
 		local room = name:find(" | ground slab", 1, true) or name:find(" | floor main room", 1, true)
-		if indoors and room or not indoors and name == "arena ground" then table.insert(floors, part) end
+		local floorList = room and floors.Indoor or name == "arena ground" and floors.Outdoor
+		if not floorList then continue end
+		local low, high = Geometry.Bounds(part)
+		if high.X - low.X > 6 and high.Z - low.Z > 6 then table.insert(floorList, { Low = low, High = high }) end
 	end
+	return floors
+end
+
+-- Returns one clear spot for a chest on one of the selected floors.
+function Loot.Position(arena, occupied, indoors, cachedFloors)
+	local byLocation = cachedFloors or Loot.CollectFloors(arena)
+	local floors = indoors and byLocation.Indoor or byLocation.Outdoor
+	if #floors == 0 then return nil end
 	for _ = 1, 600 do
-		if #floors == 0 then return nil end
 		local floor = floors[random:NextInteger(1, #floors)]
-		local low, high = Geometry.Bounds(floor)
-		if high.X - low.X < 6 or high.Z - low.Z < 6 then continue end
+		local low, high = floor.Low, floor.High
 		local candidate = Vector3.new(random:NextNumber(low.X + 3, high.X - 3), high.Y, random:NextNumber(low.Z + 3, high.Z - 3))
 		if not indoors and (candidate - arena.Center).Magnitude > arena.Radius - 8 then continue end
 		local position = arena.GroundNear(candidate)

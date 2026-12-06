@@ -2,7 +2,7 @@
 
 The full elevated extraction ring is valid, including all 64 walkway segments and four stair landings. Its inner and outer edges are outlined; the opening and ground underneath remain outside extraction. Geometry follows the imported city's position, rotation, and uniform scale.
 
-City chests target **16 indoor sites and 4 outdoor sites**. Placement checks individual floors, clearance, spawn distance, and separation from other loot. Every chest, including premium chests, drops **one item**. Medkits remain in the normal chest pool. All 16 city spawn markers remain available to deployment but are invisible and noncolliding.
+City chests target **24 indoor sites and 6 outdoor sites**. Placement checks individual floors, clearance, spawn distance, and separation from other loot. If one area runs out of clear sites, the other can fill the remaining slots. Every chest drops **one item**. Medkits can drop from normal chests. All 16 city spawn markers remain available to deployment but are invisible and noncolliding.
 
 The range receives native collision along the actual curved stair and balcony rails, preserving entrances and landings. Both supported range exports are covered. The city receives 112 stair handrail colliders.
 
@@ -26,7 +26,7 @@ The replacement is about 1.2 MB and retains the optimized building meshes and pa
 ## Exact playtests
 
 1. Start a Studio server with four clients. Queue all four, vote **City**, and enter the raid. Confirm the replacement city loads, spawn areas remain usable, and no spawn pads are visible. Repeat after uniformly enlarging the model in edit mode.
-2. Search building interiors across several floors and check outdoor spaces. In the server Explorer, `Workspace.LootChests` should contain 20 chests: 16 indoors, 4 outdoors. Check none overlap stairs, walls, or other loot. Open normal and premium chests: each must create exactly one pickup on the same floor. Have two players attempt the same chest; it must not duplicate loot.
+2. Search building interiors across several floors and check outdoor spaces. In the server Explorer, `Workspace.LootChests` should contain 30 chests, typically 24 indoors and 6 outdoors. Check that chest sites clear stairs, walls, and other loot. Open normal and premium chests and verify that each creates one pickup on the same floor. Have two players attempt the same chest and verify that only one pickup appears.
 3. Reveal extraction through the normal objective flow. Traverse the entire elevated circular walkway and all four landings. Each position should advance extraction. The center opening, ground underneath, stairs below the top, and rooftops must not. Check the red outline follows both circular edges after resizing.
 4. In the range, press against the stair rails on both staircases, all levels, the upper landing and balcony rails. Repeat on city building stairs. Rails should block the player while stair treads and landing entrances remain traversable.
 5. Equip M4A1, FAMAS, MP5 and Uzi in turn and hold ADS. Confirm a broad open notch, visible front tip, no circle or upper optic frame, and no dot overlay. SMG zoom should be barely noticeable; AR zoom should be moderate. Repeat in left-hand mode and at low/high FOV settings. Verify the AK, shotgun, pistol and sniper sights still behave as before.

@@ -20,7 +20,7 @@ local control = modules.CameraController.new()
 local character, root, head = object("Model"), object("Part"), object("Part")
 root.Name, root.CFrame, root.Parent = "HumanoidRootPart", CFrame.new(100, 10, 20), character
 head.Name, head.CFrame, head.Parent = "Head", CFrame.new(100, 11.5, 20), character
-user.Character, control._characterParts = character, {head}
+user.Character, control._characterParts = character, {[head] = true}
 control:_updateCamera(1)
 check(control:GetPerspective() == "ThirdPersonBack" and control._yaw == 0 and head.LocalTransparencyModifier == 0
     and services.UserInputService.MouseBehavior == Enum.MouseBehavior.Default and services.UserInputService.MouseIconEnabled,
@@ -44,6 +44,11 @@ for _, attribute in {"InRound", "InShootingRange"} do
     control:_updateCamera(1)
     check(control:GetPerspective() == "FirstPerson" and head.LocalTransparencyModifier == 1,
         attribute .. " starts in first person")
+    services.UserInputService.WindowFocusReleased:Fire()
+    check(services.UserInputService.MouseBehavior == Enum.MouseBehavior.Default, "Losing focus releases gameplay mouse capture")
+    services.UserInputService.WindowFocused:Fire()
+    check(services.UserInputService.MouseBehavior == Enum.MouseBehavior.LockCenter and not services.UserInputService.MouseIconEnabled,
+        "Returning focus restores mouse lock without a click")
     control:CyclePerspective(); control:_updateCamera(1)
     check(control:GetPerspective() == "ThirdPersonBack" and head.LocalTransparencyModifier == 0
         and (camera.CFrame.Position - lobbyFrame.Position).Magnitude < 0.001 and math.abs(camera.FieldOfView - lobbyFov) < 0.001,

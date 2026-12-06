@@ -134,17 +134,25 @@ check(recoveredOffer and database[recoveredOffer].Status == "Open" and #Storage.
 task.defer = savedDefer
 services.RunService.IsStudio = savedStudio
 
-local menu, movementOpen, lookEnabled = modules.MenuState, false, true
-menu.Bind({SetInventoryOpen = function(_, value) movementOpen = value end}, {SetLookEnabled = function(_, value) lookEnabled = value end})
+local menu, movementOpen = modules.MenuState, false
+local menuCamera = setmetatable({_lookEnabled = true, _windowFocused = true}, modules.CameraController)
 local oldMenuPlayer = services.Players.LocalPlayer
 services.Players.LocalPlayer = player(-7510)
 services.Players.LocalPlayer:SetAttribute("InRound", true)
+menu.Bind({SetInventoryOpen = function(_, value) movementOpen = value end}, menuCamera)
 menu.ToggleCursor()
-check(movementOpen and not lookEnabled and services.UserInputService.MouseIconEnabled, "Cursor unlock exposes the pointer using inventory-style input")
+check(not movementOpen and services.UserInputService.MouseBehavior == Enum.MouseBehavior.LockCenter,
+    "Right Shift leaves aim locked until manual cursor release is enabled")
+menu.CursorEnabled = true
+menu.ToggleCursor()
+check(movementOpen and not menuCamera._lookEnabled and services.UserInputService.MouseIconEnabled, "Cursor unlock exposes the pointer using inventory-style input")
 menu.Set("Settings", true); menu.Set("Cursor", false)
-check(not lookEnabled, "Turning off manual cursor unlock cannot relock the cursor inside settings")
+services.GuiService.MenuOpened:Fire()
+services.GuiService.MenuClosed:Fire()
+check(not menuCamera._lookEnabled, "Closing Roblox's menu cannot relock the mouse over an in-game menu")
 menu.Set("Settings", false)
-check(lookEnabled and not movementOpen and not services.UserInputService.MouseIconEnabled, "Closing the last menu restores normal look and input")
+check(menuCamera._lookEnabled and not movementOpen and not services.UserInputService.MouseIconEnabled, "Closing the last menu restores normal look and input")
+menu.CursorEnabled = false
 
 services.Players.LocalPlayer = oldMenuPlayer
 local uiPlayer = player(-7500)

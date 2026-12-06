@@ -58,6 +58,17 @@ function Bots.Carrier()
 	return nil
 end
 
+-- Snapshots living, deployed bots for the minimap sweep.
+function Bots.RadarPositions()
+	local positions = {}
+	for _, bot in Bots.List do
+		if bot.Active and bot.Alive and bot.Humanoid.Health > 0 and bot.Root.Parent then
+			table.insert(positions, bot.Root.Position)
+		end
+	end
+	return positions
+end
+
 -- Finds the bot that owns a body.
 function Bots.FromModel(model)
 	for _, bot in Bots.List do if bot.Model == model then return bot end end
@@ -190,9 +201,7 @@ function Bots.ExfilGoal(from)
 	return pad.Position + Vector3.yAxis * (pad.Size.Y / 2)
 end
 
--- Lists everyone this bot is allowed to shoot.
--- Players in the raid are always enemies. Other bots are left alone, with one exception:
--- a bot carrying the cache is hunted by all the others, and it may shoot back at them.
+-- Lists players in the raid and any rival bots the rules allow this bot to shoot.
 local function enemies(bot)
 	local list = {}
 	for _, player in Players:GetPlayers() do
@@ -271,11 +280,11 @@ function Bots.Shoot(bot, enemy, now, params)
 	local speed = enemy.Root.AssemblyLinearVelocity and enemy.Root.AssemblyLinearVelocity.Magnitude or 0
 	local direction = Ballistics.Spread(offset.Unit, Brain.AimError(Config, speed, MovementConfig.SprintWalkSpeed), random)
 	local result = Workspace:Raycast(origin, direction * bot.Weapon.Range, params)
-	-- Tell every player's device to draw the shot.
+	-- Tell every player's device to draw the shot and play its report.
 	local remote = ReplicatedStorage:FindFirstChild("WeaponRequest")
 	if remote then
-		remote:FireAllClients("Shots", { { ShooterId = bot.Id, Origin = origin,
-			EndPosition = result and result.Position or origin + direction * bot.Weapon.Range } })
+		remote:FireAllClients("Shots", { { ShooterId = bot.Id, IsBot = true, Origin = origin,
+			EndPosition = result and result.Position or origin + direction * bot.Weapon.Range } }, bot.WeaponId)
 	end
 	-- Only hurt living raiders: not the bot itself, not practice targets, not players outside the raid.
 	local humanoid = result and humanoidOf(result.Instance)

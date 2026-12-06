@@ -407,6 +407,46 @@ for _, premium in {false, true} do
     check(not ammoFound and not kitFound and #contents == 1, "Every chest tier supplies exactly one item, including guaranteed rolls")
 end
 
+do
+    local arena, cityLoot, tuning = modules.ArenaService, modules.CityLoot, modules.ChestConfig
+    local originalGround, originalDefinition = arena.RandomGround, arena.Definition
+    local originalCollect, originalPosition = cityLoot.CollectFloors, cityLoot.Position
+    for _, theme in {"Forest", "Pompeii"} do
+        arena.Definition = {Theme = theme}
+        arena.RandomGround = function(radius, occupied)
+            if radius == tuning.PlacementRadius and #occupied >= 20 then return nil end
+            return Vector3.new(12 * #occupied, 0, 0)
+        end
+        local occupied = {}
+        chests.Spawn(occupied)
+        local gold = 0
+        for chest in chests.Chests do if chest:GetAttribute("HighTier") then gold += 1 end end
+        check(#occupied == 30 and gold == tuning.HighTierCount, theme .. " fills the larger chest quota with four gold chests")
+    end
+
+    arena.Definition = {Theme = "City", Optimized = true}
+    local collections, inside, outside = 0, 0, 0
+    local floorBatch = {}
+    cityLoot.CollectFloors = function() collections += 1; return floorBatch end
+    cityLoot.Position = function(_, occupied, indoors, cached)
+        assert(cached == floorBatch, "City chest placement should reuse the scanned floor list")
+        if indoors then
+            if inside == 20 then return nil end
+            inside += 1
+        else
+            outside += 1
+        end
+        return Vector3.new(12 * #occupied, 0, 0)
+    end
+    local occupied = {}
+    chests.Spawn(occupied)
+    check(#occupied == 30 and collections == 1 and inside == 20 and outside == 10,
+        "City fills its larger chest quota outdoors if the indoor sites run out")
+    chests.Clear()
+    arena.RandomGround, arena.Definition = originalGround, originalDefinition
+    cityLoot.CollectFloors, cityLoot.Position = originalCollect, originalPosition
+end
+
 local victimPlayer = player(111); victimPlayer:SetAttribute("InRound", true)
 local victim = {Health = 150, MaxHealth = 150, TakeDamage = function(self, damage) self.Health -= damage end}
 local targetCharacter = {Player = victimPlayer, FindFirstChildOfClass = function() return victim end, FindFirstAncestorOfClass = function() end}

@@ -243,6 +243,7 @@ do
 	now += 8; heartbeat:Fire(8)
 	check(world.RoundPhase == "Countdown" and winner:GetAttribute("InRound") and bots.Count() == 3,
 		"The raid deploys one player and three bots: four raiders in total")
+	check(#bots.RadarPositions() == 0, "The UAV does not reveal bots waiting on deployment pads")
 	local playerSpawn = winnerRoot.CFrame.Position
 	local seen = {}
 	for _, bot in bots.List do
@@ -271,6 +272,9 @@ do
 	end
 	now += 0.1; heartbeat:Fire(0.1)
 	check(world.RaidPlayersAlive == 4 and not winner:GetAttribute("SoloSurvivor"), "Living bots count as opponents: the player is not a solo survivor")
+	local scan = bots.RadarPositions()
+	check(#scan == 3 and table.find(scan, bots.List[1].Root.Position) and table.find(scan, bots.List[3].Root.Position),
+		"The UAV includes every living bot, even before anyone picks up the cache")
 
 	-- Eliminating a bot: saved kill, dropped weapon, one fewer opponent.
 	local killsBefore = modules.ProgressionService.State(winner).Kills
@@ -278,6 +282,8 @@ do
 	table.clear(created)
 	modules.HealthService.Damage(winner, victim.Humanoid, 500)
 	check(not victim.Alive and bots.Living() == 2, "A player can eliminate a bot")
+	check(#bots.RadarPositions() == 2 and not table.find(bots.RadarPositions(), victim.Root.Position),
+		"The next UAV sweep drops an eliminated bot while its body is still on the map")
 	check(modules.ProgressionService.State(winner).Kills == killsBefore + 1, "Eliminating a bot counts as a kill for the player")
 	check(#created == 1 and created[1].Id == victim.WeaponId and created[1].Attributes.LoadedAmmo ~= nil, "An eliminated bot drops its weapon as loot")
 	now += 0.1; heartbeat:Fire(0.1)
@@ -530,7 +536,7 @@ do
 	bots.Think(bot, now)
 	check(bot.Root.CFrame.Position.Y == 3, "A bot that falls out of the map is returned to its spawn")
 
-	-- The carrier and the bots hunting it. Bots otherwise leave each other alone.
+	-- The carrier and the bots hunting it.
 	sightBlocked = false
 	services.Players.GetPlayers = function() return {} end
 	local rival = bots.Spawn(2, CFrame.new(0, 3, -25))
@@ -556,17 +562,28 @@ do
 	bots.Think(rival, now)
 	check(bot.Humanoid.Health < carrierHealth, "Bots do shoot a bot that is carrying the cache")
 
-	-- Without the cache in play, bots are not each other's enemies.
+	-- Rivals see and shoot each other even when neither holds the cache.
 	local reward = bot.Extraction
 	bot.Extraction = nil
 	bot.Humanoid.Health, rival.Humanoid.Health = config.MaxHealth, config.MaxHealth
 	now += 5
+	rival.TargetKey, rival.Fire = nil, {}
+	bots.Think(rival, now)
+	check(config.BotsFightEachOther and rival.Target and rival.Target.Key == bot and rival.Mode == "Fight",
+		"A bot selects another bot as an opponent even without a cache carrier")
+	now += config.ReactionSeconds[2] + 0.01
+	bots.Think(rival, now)
+	check(bot.Humanoid.Health < config.MaxHealth, "A rival bot's shot deals damage without a cache carrier")
+
+	-- The carrier-only setting still excludes regular rivals.
+	config.BotsFightEachOther = false
+	bot.Humanoid.Health, rival.Humanoid.Health = config.MaxHealth, config.MaxHealth
 	bots.Think(rival, now); bots.Think(bot, now)
 	check(rival.Target == nil and bot.Target == nil and rival.Mode ~= "Hunt" and rival.Humanoid.WalkSpeed == config.WalkSpeed,
 		"Bots that are not carrying the cache ignore each other")
 	rival.ReactUntil, rival.Fire = 0, {}
 	bots.Shoot(rival, { Model = bot.Model, Root = bot.Root, Humanoid = bot.Humanoid }, now, {})
-	check(bot.Humanoid.Health == config.MaxHealth, "A stray bot shot never hurts another bot")
+	check(bot.Humanoid.Health == config.MaxHealth, "A stray shot respects the optional carrier-only rules")
 
 	-- A player holding the cache gets the same treatment, even when the bot cannot see them yet.
 	services.Players.GetPlayers = function() return { enemy } end
@@ -768,6 +785,7 @@ do
 
 	check(bots.Routes.Found + bots.Routes.Rescued + bots.Routes.Failed > 0, "Route finding is counted during the raid")
 	bots.Clear()
+	config.BotsFightEachOther = true
 	config.Enabled = false
 	config.AlertDistance, config.TrackSeconds = senses.AlertDistance, senses.TrackSeconds
 	check(bots.Routes.Found + bots.Routes.Rescued + bots.Routes.Failed + bots.Routes.Stuck == 0, "The route count starts again for the next raid")

@@ -130,7 +130,7 @@ local function denyEnemyChallenge(player, part)
 end
 
 -- If the shot hit the shooter's own follow-up ball in time, deals the bonus damage.
-local function tryChallengeShot(player, origin, direction)
+local function tryChallengeShot(player, origin, direction, weaponId)
 	local challenge = challenges[player]
 	if not challenge or Workspace:GetServerTimeNow() > challenge.ExpiresAt then return false end
 	local result = raycast(player, origin, direction, 500)
@@ -140,7 +140,7 @@ local function tryChallengeShot(player, origin, direction)
 			damageWithFeedback(player, challenge.Humanoid, WeaponConfig.SniperFollowUpDamage, true)
 		end
 	end
-	weaponRequest:FireAllClients("Shots", { { ShooterId = player.UserId, Origin = origin, EndPosition = result and result.Position or origin + direction * 500 } })
+	weaponRequest:FireAllClients("Shots", { { ShooterId = player.UserId, Origin = origin, EndPosition = result and result.Position or origin + direction * 500 } }, weaponId)
 	clearChallenge(player)
 	return true
 end
@@ -176,7 +176,7 @@ local function fireWeapon(player, origin, direction)
 	end
 	if activeChallenge and equippedWeapon and equippedWeapon.SniperChallenge then
 		-- The follow-up ball can be shot once and finishes the headshot, even with the last bullet in the magazine.
-		tryChallengeShot(player, origin, direction)
+		tryChallengeShot(player, origin, direction, equippedItem.Id)
 		weaponRequest:FireClient(player, "State", InventoryStore.GetState(player))
 		return
 	end
@@ -228,7 +228,7 @@ local function fireWeapon(player, origin, direction)
 			end
 		end
 	end
-	weaponRequest:FireAllClients("Shots", shots)
+	weaponRequest:FireAllClients("Shots", shots, equippedItem.Id)
 	weaponRequest:FireClient(player, "State", InventoryStore.GetState(player))
 end
 

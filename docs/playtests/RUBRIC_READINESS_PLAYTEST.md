@@ -72,7 +72,7 @@ All numbers are in [BuffConfig.luau](../../src/shared/BuffConfig.luau). Set `Ena
 - The map vote screen has a new row at the bottom: **Sniper rifles this raid?** with **Allow** and **Ban** buttons and a count on each. Your own choice gets a gold outline.
 - Sniper rifles are banned only if more players vote Ban than Allow. A tie, or nobody voting, leaves them allowed.
 - When they are banned for a raid:
-  - the gold chest that always holds the AWP holds a Desert Eagle instead, and no chest rolls an AWP;
+  - all chest rolls exclude the AWP, and the other guns remain equally likely;
   - a player whose starting gun is the AWP starts with the Glock instead (their saved choice is not changed);
   - everyone sees the notice "Sniper rifles are banned this raid (voted)." as they deploy.
 - Bots never carry sniper rifles, with or without the vote.
@@ -84,8 +84,8 @@ Settings are in `SniperVote` in [RoundConfig.luau](../../src/shared/RoundConfig.
 1. Queue for a raid. On the vote screen, check the new row sits below the map cards and inside the panel.
 2. Press **Ban**. The button should show `Ban (1)` with a gold outline. Press **Allow**: the count moves across.
 3. Finish the vote on **Ban**. As you deploy you should see the banned notice.
-4. Open the gold chests. None should hold an AWP. One should hold a second Desert Eagle.
-5. Play another raid and leave the vote alone (or vote Allow). One gold chest should hold the AWP again.
+4. Open chests of either tier. The AWP should never appear while snipers are banned.
+5. Play another raid and leave the vote alone (or vote Allow). The AWP can drop from either tier at the same rate as any other gun.
 6. If you have the AWP unlocked (level 7) and equipped: vote Ban and check you start with the Glock, and still have the AWP equipped in the lobby afterwards.
 
 ## 4. Gun attachments

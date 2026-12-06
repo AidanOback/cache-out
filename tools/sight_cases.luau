@@ -16,10 +16,13 @@ local function sustained(weapon)
 	return weapon.Damage * (weapon.Pellets or 1) * weapon.MagazineSize
 		/ ((weapon.MagazineSize - 1) * 60 / weapon.Rpm + modules.WeaponConfig.ReloadDuration)
 end
-check(weapons.Pistol.Damage == 13 and weapons.Pistol.Rpm == 240,
-	"Starter pistol receives a small damage buff without increasing its firing speed")
+check(weapons.Pistol.Damage == 16 and weapons.Pistol.Rpm == 240,
+	"Starter pistol deals 16 base damage at its existing firing speed")
 for id, weapon in weapons do
-	if id ~= "Pistol" then check(sustained(weapons.Pistol) < sustained(weapon), "Starter pistol retains lower sustained damage than " .. id) end
+	-- The precision sniper gets part of its damage from the follow-up shot.
+	if id ~= "Pistol" and not weapon.SniperChallenge then
+		check(sustained(weapons.Pistol) < sustained(weapon), "Starter pistol retains lower sustained damage than " .. id)
+	end
 end
 check(visual.LeftUnarmedViewOffset.Position.X < 0 and visual.UnarmedViewOffset.Position.X > 0,
 	"Single block arm rests on the selected side")

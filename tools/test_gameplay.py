@@ -92,6 +92,7 @@ local function signal()
         Fire = function(_, ...) for _, callback in callbacks do callback(...) end end}
 end
 local services = {
+    GuiService = {MenuOpened = signal(), MenuClosed = signal()},
     PathfindingService = {},
     ServerStorage = {},
     DataStoreService = {GetDataStore = function() return dataStore end},
@@ -100,7 +101,8 @@ local services = {
     ReplicatedStorage = {Shared = {ChestConfig = "ChestConfig", RoundConfig = "RoundConfig", ItemConfig = "ItemConfig", WeaponConfig = "WeaponConfig", ArenaLayout = "ArenaLayout", MovementConfig = "MovementConfig", MovementRules = "MovementRules", AbilityConfig = "AbilityConfig"}},
     RunService = {IsStudio = function() return false end, BindToRenderStep = function() end, Heartbeat = signal()},
     ContextActionService = {BindActionAtPriority = function() end, UnbindAction = function() end},
-    UserInputService = {WindowFocusReleased = signal(), InputChanged = signal(), InputEnded = signal(), GetFocusedTextBox = function() end},
+    UserInputService = {WindowFocusReleased = signal(), WindowFocused = signal(), InputChanged = signal(), InputEnded = signal(),
+        GetFocusedTextBox = function() end, IsMouseButtonPressed = function() return false end},
     Workspace = {GetDescendants = function() return {} end, SetAttribute = function(self, name, value) self[name] = value end, GetAttribute = function(self, name) return self[name] end, Blockcast = function() end,
         GetAttributeChangedSignal = function() return signal() end},
     TweenService = {Create = function(_, object, _, goal) return {Play = function() for key, value in goal do object[key] = value end end} end},
@@ -430,7 +432,9 @@ parts.append(f"modules.InputController = (function()\n{source('src/client/InputC
 parts.append(f"modules.CameraController = (function()\n{source('src/client/CameraController.luau')}\nend)()\n")
 for name in ["HelpScreen", "TitleScreen"]:
     parts.append(f"modules.{name} = (function()\n{source('src/client/' + name + '.luau')}\nend)()\n")
-for name in ["ItemInspect", "CharacterViewport", "SensorController", "IronSightController", "ScopeBlur", "ScopeController", "CombatFeedback", "TracerController", "WeaponController"]:
+parts.append('services.ReplicatedStorage.Shared.AudioConfig = "AudioConfig"')
+parts.append(f"modules.AudioConfig = (function()\n{source('src/shared/AudioConfig.luau')}\nend)()\n")
+for name in ["ItemInspect", "CharacterViewport", "SensorController", "IronSightController", "ScopeBlur", "ScopeController", "CombatFeedback", "TracerController", "GameAudio", "WeaponController"]:
     parts.append(f'script.Parent.{name} = "{name}"')
     parts.append(f"modules.{name} = (function()\n{source('src/client/' + name + '.luau')}\nend)()\n")
 parts.append(f"modules.WeaponService = (function()\n{source('src/server/WeaponService.server.luau')}\nend)()\n")

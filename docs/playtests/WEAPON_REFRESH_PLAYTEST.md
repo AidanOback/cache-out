@@ -16,7 +16,7 @@ All nine guns now have individual Roblox-native geometry, shared by first-person
 
 The Desert Eagle uses the familiar iron-sight ADS view. No magnifying accessory has been added. Its visual reference is the [manufacturer's brushed-chrome Desert Eagle](https://shopkahrfirearmsgroup.com/copy-of-desert-eagle-50-ae-brushed-chrome/). These are stylized native-part models, not dimensionally exact scanned replicas.
 
-Pistol damage rises from **12 to 13**. Magazine size, 240 RPM, recoil, range, falloff, and headshot multiplier remain unchanged. At full damage, its magazine-and-reload sustained output stays below every other gun. Against a 150-health bot inside the full-damage distance, twelve torso hits kill instead of thirteen.
+The starter pistol now deals **16 base damage**. Against a 150-health bot inside the full-damage distance, ten torso hits are enough for an elimination.
 
 Inventory and hotbar cards no longer show ammunition counts or magazine bars. The equipped magazine/reload HUD remains, because magazines still empty during ordinary play. Inventory stats appear only while hovering an occupied card, outside the inventory's right edge; the equipped item alone does not open the panel. Gun names on inventory cards also appear only on hover. The objective strip appears only when carrying an extraction item. Range stands and dropped guns have no persistent name labels. A tightly aimed, reachable pickup shows its existing interaction prompt. Ground corner marks are removed and ordinary loot outlines appear only on focus.
 
@@ -38,7 +38,7 @@ Training bots and targets have no native humanoid name or health labels. One sma
 5. Press **E** to open the field inventory. Confirm there are five cards, no ammunition totals/counts, no permanent bottom-right stats block, and no stats before hovering. Hover a gun: its name and stats should appear in the external right panel. Move to another gun, an empty card, and outside the inventory. Stats must update or disappear immediately. Drag between slots and confirm no stale stats remain. Repeat with a narrower Studio window; both panels should fit.
 6. Select an empty slot using **1–5**. Confirm exactly one large yellow block arm appears on the right. Left-click to punch. Open **Settings [M]**, enable left-handed view, close settings, and verify the arm and punch move to the left. Check gun ADS in both handedness settings too.
 7. Look away from stationary and moving bots: no text or health should remain above them. Aim at a bot's head or torso and confirm only its health appears. Aim just off its silhouette, then farther away; the bar should disappear beyond the small tolerance. Test behind cover, while the inventory is open, and through a kill/respawn cycle. No “Stationary bot” or “Moving bot” text should appear.
-8. With a fresh 150-health bot less than 30 studs away, fire the Glock into its torso without headshots. Verify 13 damage per hit and twelve hits to kill. Compare with the other guns; the Glock should still feel weakest overall.
+8. With a fresh 150-health bot less than 30 studs away, fire the Glock into its torso. Verify 16 damage per hit and an elimination on the tenth hit.
 9. In a two-player Studio session, have the players aim at different bots. Each should see only their own focused health display. Verify gun damage, pickups, replacing items in a full inventory, and raid reloads still follow server decisions. In a raid, collect an extraction item and check that its compact objective strip appears in the inventory only while carried.
 
 ## Files

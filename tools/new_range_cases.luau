@@ -148,7 +148,7 @@ inventory.Equip(visitor, 2)
 check(not inventory.AddPickup(visitor, "Fist") and inventory.GetData(visitor).Inventory[2] == nil
     and inventory.GetEquippedWeapon(visitor) == modules.ItemConfig.Unarmed and inventory.DropEquipped(visitor) == nil,
     "Default fists cannot be picked up, carried, dropped or duplicated")
-check(not table.find(modules.ChestConfig.NormalGear, "Fist") and not table.find(modules.ItemConfig.MeleeLoot, "Fist")
+check(not table.find(modules.ChestConfig.NormalUtilities, "Fist") and not table.find(modules.ItemConfig.MeleeLoot, "Fist")
     and not modules.ProgressionRules.Weapon("Fist"), "Fists are absent from chests, melee loot and the unlock catalog")
 inventory.Equip(visitor, 5)
 check(inventory.GetEquippedWeapon(visitor).Id == "Fist" and inventory.GetState(visitor).Items[5] == false,

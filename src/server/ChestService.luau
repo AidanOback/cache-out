@@ -5,6 +5,7 @@ local TweenService = game:GetService("TweenService")
 local Config = require(Shared.ChestConfig)
 local ItemConfig = require(Shared.ItemConfig)
 local ArenaService = require(script.Parent.ArenaService)
+local CityLoot = require(script.Parent.CityLoot)
 local GroundItemService = require(script.Parent.GroundItemService)
 local RaidRules = require(script.Parent.RaidRules)
 local ChestService = { Chests = {} }
@@ -14,10 +15,17 @@ local random = Random.new()
 
 -- Decides what a chest holds: one piece of gear, picked at random unless a certain one is promised.
 function ChestService.RollContents(highTier, guaranteedGear)
-	local pool = highTier and Config.HighTierGear or Config.NormalGear
-	local gear = guaranteedGear or pool[random:NextInteger(1, #pool)]
-	-- A gun the group voted out of this raid is swapped for its stand-in.
-	return { RaidRules.ChestItem(gear) }
+	if guaranteedGear then return { RaidRules.ChestItem(guaranteedGear) } end
+	local utilityChance = highTier and Config.GoldUtilityChance or Config.NormalUtilityChance
+	if random:NextNumber(0, 1) < utilityChance then
+		local utilities = highTier and Config.GoldUtilities or Config.NormalUtilities
+		return { utilities[random:NextInteger(1, #utilities)] }
+	end
+	local weapons = {}
+	for _, weaponId in Config.Weapons do
+		if not RaidRules.Banned(weaponId) then table.insert(weapons, weaponId) end
+	end
+	return { weapons[random:NextInteger(1, #weapons)] }
 end
 
 -- Builds one chest in the world.
@@ -69,15 +77,22 @@ end
 -- Places this raid's chests on clear ground and fills them.
 function ChestService.Spawn(occupied)
 	ChestService.Clear()
+	local city = ArenaService.Definition and ArenaService.Definition.Optimized
+	local cityFloors = city and CityLoot.CollectFloors(ArenaService)
 	for index = 1, Config.Count do
-		local city = ArenaService.Definition and ArenaService.Definition.Optimized
-		local position = city and require(script.Parent.CityLoot).Position(ArenaService, occupied, index <= Config.CityIndoorCount)
-			or not city and ArenaService.RandomGround(Config.PlacementRadius, occupied)
+		local position
+		if cityFloors then
+			local indoors = index <= Config.CityIndoorCount
+			position = CityLoot.Position(ArenaService, occupied, indoors, cityFloors)
+				or CityLoot.Position(ArenaService, occupied, not indoors, cityFloors)
+		else
+			position = ArenaService.RandomGround(Config.PlacementRadius, occupied)
+				or ArenaService.RandomGround(Config.FallbackPlacementRadius, occupied)
+		end
 		if not position then warn("Cache Out: placed only " .. (index - 1) .. " of " .. Config.Count .. " chests; remaining surfaces are blocked."); break end
 		local highTier = index <= Config.HighTierCount
-		-- The first chests are the gold ones. Between them they always hold every gold-tier item at least once.
-		local guaranteed = highTier and Config.HighTierGear[index]
-			or index == Config.HighTierCount + 1 and Config.GuaranteedUtility or nil
+		-- The first normal chest keeps the guaranteed sensor.
+		local guaranteed = index == Config.HighTierCount + 1 and Config.GuaranteedUtility or nil
 		createChest(position, highTier, guaranteed)
 		table.insert(occupied, position)
 	end

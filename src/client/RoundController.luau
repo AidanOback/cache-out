@@ -2,6 +2,7 @@
 -- the extraction progress bar. It only shows what the server reports.
 local Theme = require(script.Parent.UITheme)
 local ResultToast = require(script.Parent.ResultToast)
+local Audio = require(script.Parent.GameAudio)
 local C = Theme.Colors
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
@@ -16,6 +17,8 @@ RoundController.__index = RoundController
 
 local MAP_FIELD_OF_VIEW = 48
 local MAP_EDGE_RADIUS = 0.46
+local MAP_CAMERA_HEIGHT = (RoundConfig.MapWorldSize * 0.5) / math.tan(math.rad(MAP_FIELD_OF_VIEW * 0.5))
+local MAP_PART_PROPERTIES = { CFrame = true, Size = true, Color = true, Material = true, Transparency = true, TextureID = true }
 
 -- Makes a simplified copy of one map part to draw on the minimap. Roofs and ceilings are left out.
 function RoundController.CopyMapPart(source, layoutOnly)
@@ -99,10 +102,13 @@ function RoundController:_createInterface()
 	local viewportCorner = Instance.new("UICorner"); viewportCorner.CornerRadius = UDim.new(1, 0); viewportCorner.Parent = viewport
 	local world = Instance.new("WorldModel"); world.Parent = viewport
 	self._mapCopies = {}
+	local mapPartConnections = {}
 	self._mapAppearanceConnections = {}
 	self._mapCopyCount = 0
 	-- Removes a part from the minimap.
 	local function removeMapPart(source)
+		local partConnection = mapPartConnections[source]
+		if partConnection then partConnection:Disconnect(); mapPartConnections[source] = nil end
 		local connection = self._mapAppearanceConnections[source]
 		if connection then connection:Disconnect(); self._mapAppearanceConnections[source] = nil end
 		local clone = self._mapCopies[source]
@@ -116,6 +122,12 @@ function RoundController:_createInterface()
 		clone.Parent = world
 		self._mapCopies[source] = clone
 		self._mapCopyCount += 1
+		local layoutOnly = self._layoutMap
+		mapPartConnections[source] = source.Changed:Connect(function(property)
+			if not MAP_PART_PROPERTIES[property] then return end
+			if layoutOnly and property ~= "CFrame" and property ~= "Size" then return end
+			clone[property] = source[property]
+		end)
 		local appearance = source:FindFirstChildOfClass("SurfaceAppearance")
 		if appearance and not self._layoutMap then
 			self._mapAppearanceConnections[source] = appearance.Changed:Connect(function()
@@ -134,6 +146,8 @@ function RoundController:_createInterface()
 			if arena == self._mapSource then return end
 			if self._mapAdded then self._mapAdded:Disconnect() end
 			if self._mapRemoved then self._mapRemoved:Disconnect() end
+			for _, connection in mapPartConnections do connection:Disconnect() end
+			table.clear(mapPartConnections)
 			for _, connection in self._mapAppearanceConnections do connection:Disconnect() end
 			table.clear(self._mapAppearanceConnections)
 			world:ClearAllChildren(); table.clear(self._mapCopies); self._mapCopyCount = 0
@@ -192,6 +206,8 @@ function RoundController:_connect()
 	-- Shows or hides the raid screens as the player enters or leaves a raid.
 	local function updateRoundState()
 		local inRound = Players.LocalPlayer:GetAttribute("InRound") == true
+		if inRound and not self._wasInRound then Audio.Cue("Deploy") end
+		self._wasInRound = inRound
 		self._map.Visible = inRound
         local endsAt = Workspace:GetAttribute("RaidEndsAt")
         self._timer.Visible = inRound and endsAt ~= nil
@@ -206,6 +222,7 @@ function RoundController:_connect()
             if carrier ~= self._lastCarrier then
                 self._lastCarrier = carrier
                 if carrier ~= "" then
+					Audio.Cue("Cache", carrier == Players.LocalPlayer.DisplayName and 1.08 or 0.9)
                     self._captureAlertUntil = os.clock() + 4
                     self._captureAlert = carrier == Players.LocalPlayer.DisplayName and "Cache secured! Reach extraction."
                         or carrier .. " CAPTURED THE ITEM!"
@@ -245,6 +262,7 @@ function RoundController:_connect()
 			self._status.Text = string.format("%d queued  /  %s\n%s", count, state, own)
 		end
 		if not inRound then
+			self._lastCarrier = nil
 			self._progressBack.Visible = false
 			for _, dot in self._radarDots do dot:Destroy() end
 			table.clear(self._radarDots)
@@ -285,6 +303,7 @@ function RoundController:_connect()
 						(1 - value.Progress) * (value.Duration or RoundConfig.ExfilDuration), value.Inside and "" or "  /  DECAYING")
 				end
 			elseif action == "Result" then
+				Audio.Cue(value.Won and "Extracted" or "Lost")
 				self._results:Show(value)
 			elseif action == "RadarPulse" then
 				self._sweepStarted = os.clock()
@@ -297,18 +316,12 @@ function RoundController:_connect()
 	end
 	-- This runs just after the camera updates each frame, so the minimap matches the way the player is facing right now.
 	RunService:BindToRenderStep("CacheOut_Minimap", Enum.RenderPriority.Camera.Value + 2, function()
+		if not self._map.Visible then return end
 		local sweepProgress = (os.clock() - self._sweepStarted) / 0.9
-		self._sweep.Visible = self._map.Visible and sweepProgress >= 0 and sweepProgress <= 1
+		self._sweep.Visible = sweepProgress >= 0 and sweepProgress <= 1
         self._sweep.Position = UDim2.fromScale(0.5, math.clamp(sweepProgress, 0, 1))
         self._sweep.Size = UDim2.new(ScanSweep.CircleWidth(sweepProgress), 0, 0, 2)
         self._sweep.BackgroundTransparency = 0.25
-		for source, copy in self._mapCopies do
-			if not source:IsDescendantOf(Workspace) then copy:Destroy(); self._mapCopies[source] = nil
-			else
-				copy.CFrame = source.CFrame; copy.Color = source.Color; copy.Material = source.Material; copy.Transparency = source.Transparency
-				if source:IsA("MeshPart") then copy.TextureID = source.TextureID end
-			end
-		end
 		local root = Players.LocalPlayer.Character and Players.LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
 		if not root then return end
 
@@ -325,9 +338,7 @@ function RoundController:_connect()
 		self._exfilDot.Visible = exfil ~= nil and Workspace:GetAttribute("ExfilRevealed") == true
 		if objective then self._objectiveDot.Position = self:_mapPosition(objective, center) end
 		if exfil then self._exfilDot.Position = self:_mapPosition(exfil, center) end
-		local cameraHeight = (RoundConfig.MapWorldSize * 0.5) / math.tan(math.rad(MAP_FIELD_OF_VIEW * 0.5))
-		self._mapCamera.CFrame = CFrame.lookAt(center + Vector3.new(0, cameraHeight, 0), center, self._mapForward)
-		self._playerDot.Position = UDim2.fromScale(0.5, 0.5)
+		self._mapCamera.CFrame = CFrame.lookAt(center + Vector3.new(0, MAP_CAMERA_HEIGHT, 0), center, self._mapForward)
 		for index, dot in self._radarDots do
 			dot.Position = self:_mapPosition(self._radarPositions[index], center)
             if ScanSweep.Crossed(self._sweepPrevious or -0.001, math.min(1, sweepProgress), dot.Position.Y.Scale) then dot.Visible = true end

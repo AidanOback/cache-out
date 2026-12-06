@@ -74,7 +74,7 @@ check(not inventory._equipmentPanel.Visible and not inventory._slotVisuals[3].Na
     "Equipped gear does not expose stats or a gun name before hover")
 inventory._slotButtons[3].MouseEnter:Fire()
 check(inventory._equipmentPanel.Visible and inventory._equipmentName.Text == "Glock 17"
-    and inventory._equipmentInfo.Text:find("13") and inventory._equipmentPanel.Position.X.Offset > inventory._modal.Size.X.Offset,
+    and inventory._equipmentInfo.Text:find("DAMAGE    16", 1, true) and inventory._equipmentPanel.Position.X.Offset > inventory._modal.Size.X.Offset,
     "Hover reveals current weapon stats outside the inventory's right edge")
 inventory._slotButtons[3].MouseLeave:Fire()
 inventory._slotButtons[2].MouseEnter:Fire()

@@ -23,8 +23,8 @@ CameraController.__index = CameraController
 -- Creates the camera and starts updating it every frame.
 function CameraController.new()
 	local self = setmetatable({}, CameraController)
-	self._enabled = true
 	self._lookEnabled = true
+	self._windowFocused = true
 	self._sensitivity = 1
 	self._sensitivityX = 1
 	self._sensitivityY = 1
@@ -42,12 +42,23 @@ function CameraController.new()
 	self._isSliding = false
 	self._isCrouching = false
 	self._isSprinting = false
-	self._characterParts = {}
+	self._characterParts, self._characterEffects = {}, {}
+	self._wallParams = RaycastParams.new()
+	self._wallParams.FilterType = Enum.RaycastFilterType.Exclude
 
 	local player = Players.LocalPlayer
 	player.CameraMode = Enum.CameraMode.Classic
 	player.CameraMinZoomDistance = THIRD_PERSON_DISTANCE
 	player.CameraMaxZoomDistance = THIRD_PERSON_DISTANCE
+	UserInputService.WindowFocusReleased:Connect(function()
+		self._windowFocused = false
+		self:_syncMouse(self:IsInGame())
+	end)
+	UserInputService.WindowFocused:Connect(function()
+		self._windowFocused = true
+		self._skipMouseDelta = true
+		self:_syncMouse(self:IsInGame())
+	end)
 	player.CharacterAdded:Connect(function(character)
 		self:_prepareCharacter(character)
 	end)
@@ -73,6 +84,7 @@ function CameraController:_prepareCharacter(character)
 	self._cameraHeight = head.Position.Y - rootPart.Position.Y
 	self._characterParts = {}
 	self._characterEffects = {}
+	self._wallParams.FilterDescendantsInstances = { character }
 	if self._spawnViewConnection then self._spawnViewConnection:Disconnect() end
 	-- Faces the camera the way the server asked after a spawn or teleport.
 	local function applySpawnView()
@@ -86,17 +98,30 @@ function CameraController:_prepareCharacter(character)
 	local function trackCharacterPart(descendant)
 		if Players.LocalPlayer.Character ~= character then return end
 		if descendant:IsA("BasePart") then
-			table.insert(self._characterParts, descendant)
+			self._characterParts[descendant] = true
+			if self._characterVisible == false then descendant.LocalTransparencyModifier = 1 end
 		elseif descendant:IsA("ParticleEmitter") or descendant:IsA("Trail") or descendant:IsA("Light") then
-			-- A worn cosmetic's glow and particles would sit right inside the camera in first person, so they are tracked too.
-			table.insert(self._characterEffects, descendant)
+			self._characterEffects[descendant] = descendant.Enabled
+			if self._characterVisible == false then descendant.Enabled = false end
 		end
 	end
 
 	for _, descendant in character:GetDescendants() do
 		trackCharacterPart(descendant)
 	end
-	character.DescendantAdded:Connect(trackCharacterPart)
+	if self._partAdded then self._partAdded:Disconnect(); self._partRemoving:Disconnect() end
+	self._partAdded = character.DescendantAdded:Connect(trackCharacterPart)
+	self._partRemoving = character.DescendantRemoving:Connect(function(descendant)
+		if self._characterParts[descendant] then
+			descendant.LocalTransparencyModifier = 0
+			self._characterParts[descendant] = nil
+		end
+		local enabled = self._characterEffects[descendant]
+		if enabled ~= nil then
+			descendant.Enabled = enabled
+			self._characterEffects[descendant] = nil
+		end
+	end)
 end
 
 -- Points the camera in a given direction.
@@ -109,36 +134,43 @@ end
 
 -- Shows or hides the player's own body. It is hidden in first person so it does not block the view.
 function CameraController:_setCharacterVisible(visible)
+	if self._characterVisible == visible then return end
+	self._characterVisible = visible
 	local transparency = visible and 0 or 1
-	for _, characterPart in self._characterParts do
-		if characterPart.Parent then
-			characterPart.LocalTransparencyModifier = transparency
-		end
+	for characterPart in self._characterParts do
+		characterPart.LocalTransparencyModifier = transparency
 	end
-	for _, effect in self._characterEffects or {} do
-		if effect.Parent then effect.Enabled = visible end
+	for effect, enabled in self._characterEffects do
+		if not visible then self._characterEffects[effect] = effect.Enabled end
+		effect.Enabled = visible and enabled
 	end
 end
 
 -- Where the third-person camera should sit. It moves closer if a wall is in the way.
-function CameraController:_getThirdPersonPosition(focusPosition, desiredPosition, character)
-	local raycastParams = RaycastParams.new()
-	raycastParams.FilterType = Enum.RaycastFilterType.Exclude
-	raycastParams.FilterDescendantsInstances = { character }
-
-	local result = Workspace:Raycast(focusPosition, desiredPosition - focusPosition, raycastParams)
+function CameraController:_getThirdPersonPosition(focusPosition, desiredPosition)
+	local result = Workspace:Raycast(focusPosition, desiredPosition - focusPosition, self._wallParams)
 	if result then
 		return result.Position + result.Normal * 0.2
 	end
 	return desiredPosition
 end
 
+-- Keeps cursor ownership with the camera, including after returning from menus or another window.
+function CameraController:_syncMouse(field)
+	local looking = self._lookEnabled and self._windowFocused and not UserInputService:GetFocusedTextBox()
+	local rotating = looking and (field or UserInputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton2))
+	local behavior = rotating and (field and Enum.MouseBehavior.LockCenter or Enum.MouseBehavior.LockCurrentPosition)
+		or Enum.MouseBehavior.Default
+	local showIcon = not (field and looking)
+	if UserInputService.MouseBehavior ~= behavior then UserInputService.MouseBehavior = behavior end
+	if UserInputService.MouseIconEnabled ~= showIcon then UserInputService.MouseIconEnabled = showIcon end
+	return rotating
+end
+
 -- Runs every frame: reads the mouse and places the camera.
 function CameraController:_updateCamera(deltaTime)
-	if not self._enabled then
-		return
-	end
-
+	local field = self:IsInGame()
+	local rotating = self:_syncMouse(field)
 	local character = Players.LocalPlayer.Character
 	local rootPart = character and character:FindFirstChild("HumanoidRootPart")
 	local camera = Workspace.CurrentCamera
@@ -146,13 +178,7 @@ function CameraController:_updateCamera(deltaTime)
 		return
 	end
 
-	local field = self:IsInGame()
-	local rotating = self._lookEnabled and (field or UserInputService:IsMouseButtonPressed(Enum.UserInputType.MouseButton2))
-	UserInputService.MouseBehavior = rotating and (field and Enum.MouseBehavior.LockCenter or Enum.MouseBehavior.LockCurrentPosition)
-		or Enum.MouseBehavior.Default
-	UserInputService.MouseIconEnabled = not (field and self._lookEnabled)
-	if rotating then
-
+	if rotating and not self._skipMouseDelta then
 		local mouseDelta = UserInputService:GetMouseDelta()
 		local sensitivityX = self._advancedSensitivity and self._sensitivityX or self._sensitivity
 		local sensitivityY = self._advancedSensitivity and self._sensitivityY or self._sensitivity
@@ -163,6 +189,7 @@ function CameraController:_updateCamera(deltaTime)
 			MAX_PITCH
 		)
 	end
+	self._skipMouseDelta = false
 
 	local targetSlideOffset = self._isSliding and SLIDE_CAMERA_OFFSET or (self._isCrouching and MovementConfig.CrouchCameraOffset or 0)
 	local slideAlpha = 1 - math.exp(-SLIDE_CAMERA_BLEND_SPEED * deltaTime)
@@ -182,12 +209,12 @@ function CameraController:_updateCamera(deltaTime)
 
 	if perspective == "FirstPerson" then
 		self:_setCharacterVisible(false)
-		camera.CFrame = CFrame.new(focusPosition) * cameraRotation
+		camera.CFrame = self._aimCFrame
 	else
 		self:_setCharacterVisible(true)
 		local direction = perspective == "ThirdPersonBack" and -cameraRotation.LookVector or cameraRotation.LookVector
 		local desiredPosition = focusPosition + direction * THIRD_PERSON_DISTANCE
-		local cameraPosition = self:_getThirdPersonPosition(focusPosition, desiredPosition, character)
+		local cameraPosition = self:_getThirdPersonPosition(focusPosition, desiredPosition)
 		camera.CFrame = CFrame.lookAt(cameraPosition, focusPosition, Vector3.yAxis)
 	end
 
@@ -264,23 +291,11 @@ function CameraController:SetAiming(isAiming, aimFieldOfView, zoom)
 	if aimFieldOfView then self._aimFieldOfView = aimFieldOfView end
 end
 
--- Turns the whole camera on or off.
-function CameraController:SetEnabled(enabled)
-	self._enabled = enabled
-	if not enabled then
-		self:_setCharacterVisible(true)
-		UserInputService.MouseBehavior = Enum.MouseBehavior.Default
-		UserInputService.MouseIconEnabled = true
-	end
-end
-
 -- Turns mouse-look on or off (off while a menu is open).
 function CameraController:SetLookEnabled(enabled)
+	if self._lookEnabled ~= enabled then self._skipMouseDelta = true end
 	self._lookEnabled = enabled
-	if not enabled then
-		UserInputService.MouseBehavior = Enum.MouseBehavior.Default
-		UserInputService.MouseIconEnabled = true
-	end
+	self:_syncMouse(self:IsInGame())
 end
 
 -- Settings menu values: mouse sensitivity, left-handed mode and field of view.
